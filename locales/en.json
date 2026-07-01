@@ -1,75 +1,179 @@
 {
   "seo": {
-    "title": "Home Page SEO Title",
-    "description": "SEO description for your website.",
-    "keywords": "landing page, template, skeleton",
+    "title": "Game UXUI Fundamentals — Game Interface Design Course | Gamegabyte",
+    "description": "Game UXUI Fundamentals course, September 2026 intake. From the basics to advanced HUD systems, 13 modules covering everything you need for game interface design, with 1:1 mentor feedback.",
+    "keywords": "game ui, game ux, game interface design, game ui course, gamegabyte, figma game design",
     "alternateUrl": "/"
   },
   "t": {
     "nav": {
-      "logoText": "SKELETON",
-      "services": "Services",
-      "about": "About",
+      "logoText": "GAMEGABYTE",
+      "home": "Home",
+      "courses": "Courses",
+      "caseStudies": "Case Studies",
       "contact": "Contact",
+      "cta": "ENROLL NOW",
       "langSwitchText": "Tiếng Việt",
       "langSwitchCode": "vi"
     },
     "hero": {
-      "badge": "⚡ Featured Tag",
-      "titleHighlight": "Title",
-      "titleTail": "For Your Landing Page",
-      "subtitle": "This is a brief subtitle introducing your product, service, or campaign.",
-      "ctaPrimary": "Primary Action",
-      "ctaSecondary": "Learn More",
-      "stats": [
-        { "value": "100+", "label": "Metric A" },
-        { "value": "99%", "label": "Metric B" }
-      ]
+      "kicker": "Online course, batch #03",
+      "title": "GAME UXUI FUNDAMENTALS",
+      "titleAccent": "september 2026",
+      "bullets": [
+        "13 Weeks Of Live Sessions",
+        "Lifetime Access",
+        "Discord Community",
+        "1:1 Mentorship",
+        "Long-Term Support",
+        "Certificate Of Completion"
+      ],
+      "cta": "Enroll Now"
     },
-    "services": {
-      "title": "Our Services",
-      "subtitle": "A brief overview of the services you provide.",
-      "items": [
+    "whoIsThisFor": {
+      "kicker": "#WHO IT'S FOR",
+      "headingPrefix": "This Course Is Made For ",
+      "headingUnderline": "You",
+      "subtitle": "No hand-drawing skills required. Just Figma and a passion for game UI.",
+      "toolBadge": "Tool: FIGMA",
+      "cards": [
         {
-          "icon": "📦",
-          "title": "Service 1",
-          "description": "A short details description for service number 1."
+          "n": "01",
+          "title": "Graphic Designer",
+          "body": "You work in the creative industry and want to expand your skills into professional game interface design."
         },
         {
-          "icon": "🛠️",
-          "title": "Service 2",
-          "description": "A short details description for service number 2."
+          "n": "02",
+          "title": "Product Designer, UI/UX Designer",
+          "body": "You have a product design background and want to move into game UI — a booming market."
+        },
+        {
+          "n": "03",
+          "title": "Game Artist",
+          "body": "You come from a different field but are passionate about games and want to start a career in game UI design."
+        },
+        {
+          "n": "04",
+          "title": "Graphic Design Student",
+          "body": "You're studying design and want to dive into game UI to stand out in your graduation portfolio."
         }
+      ],
+      "reassurance": "✦ No hand-drawing experience required · Figma only · Suitable from beginner to intermediate"
+    },
+    "syllabus": {
+      "kicker": "#CURRICULUM",
+      "heading": "Course Syllabus.",
+      "sub1": "20% UX - 80% UI. By the end of the course, students will have a strong portfolio to apply to game studios",
+      "sub2": "From game UI fundamentals to advanced HUD systems, 13 modules cover everything you need to know about game interface design.",
+      "modules": [
+        { "n": "01", "title": "Introduction to Game UI/UX, Styles & Moodboard", "body": "Explore the visual language of game interfaces and build your first moodboard.", "tags": ["Fundamentals", "Visual Design", "Moodboard"] },
+        { "n": "02", "title": "Setup Frames, Wireframing a Game MVP (1)", "body": "Set up your Figma environment and wireframe your first game screen.", "tags": ["Figma", "Wireframe", "MVP"] },
+        { "n": "03", "title": "Wireframing a Game MVP (2)", "body": "Continue building your game MVP with advanced wireframing techniques and flows.", "tags": ["Layout", "Flow", "Mobile"] },
+        { "n": "04", "title": "Game Design System: PC Layout & Typography", "body": "Build a scalable type system and layout grid for PC game interfaces.", "tags": ["Typography", "Grid", "PC"] },
+        { "n": "05", "title": "Game Design System: Colors, Gradients & Backgrounds", "body": "Develop a consistent color palette with gradients and atmospheric backgrounds.", "tags": ["Color", "Gradient", "Atmosphere"] },
+        { "n": "06", "title": "Game Design System: Icons & Buttons", "body": "Design a consistent icon library and interactive button states for games.", "tags": ["Icons", "Components", "Buttons"] },
+        { "n": "07", "title": "Main Menu & Player HUD", "body": "Build status bars, minimaps, skill bars, and crosshair systems used in AAA games.", "tags": ["HUD", "Navigation", "Status Bar"] },
+        { "n": "08", "title": "Overlay: Inventory, Pause & Loading Screens", "body": "Design a complete set of overlay screens with smooth transition effects.", "tags": ["Overlays", "UX", "Feedback"] },
+        { "n": "09", "title": "Modals & Popups", "body": "Create confirmation dialogs, tooltips, and popup systems that feel native to games.", "tags": ["Dialogs", "Interaction", "Polish"] },
+        { "n": "10", "title": "Equipment & Settings", "body": "Design an equipment selection interface and an accessible settings panel.", "tags": ["Settings", "UX", "Accessibility"] },
+        { "n": "11", "title": "Prototyping & Portfolio Presentation", "body": "Bring your game UI to life with Figma prototyping and present your work.", "tags": ["Prototype", "Portfolio", "Figma"] },
+        { "n": "12", "title": "Portfolio Presentation (2)", "body": "Refine, iterate, and present a production-ready portfolio piece.", "tags": ["Portfolio", "Presentation", "Review"] },
+        { "n": "+13", "title": "Tips / Tricks / Interview Prep (Bonus)", "body": "Industry secrets, freelancing tips, and how to land your first game UI job.", "tags": ["Bonus", "Career", "Interview"] }
       ]
     },
-    "about": {
-      "title": "About Us",
-      "subtitle": "Information about our project",
-      "description": "Detailed description of your project history, goal, or mission statement.",
-      "highlights": [
-        "Key highlight number 1",
-        "Key highlight number 2",
-        "Key highlight number 3"
+    "feedback": {
+      "kicker": "AN EXCLUSIVE PERK",
+      "heading": "1:1 Feedback From Your Mentor. Anytime.",
+      "body": "Whenever you're ready, submit your work and get detailed 1:1 feedback from mentor Thalia Tran. No session limits, no extra cost. This is your chance to polish your portfolio to the highest professional standard.",
+      "features": ["Unlimited Sessions", "Completely Free", "Portfolio-Focused"],
+      "statValue": "100%",
+      "statCaption": "of students are satisfied with the quality of feedback"
+    },
+    "certificate": {
+      "kicker": "#CERTIFICATE",
+      "heading": "Earn A Certificate Of Completion",
+      "body": "After completing all 13 sessions and the final project, students receive a Certificate of Completion",
+      "checklist": [
+        "Awarded upon course completion (at least 70% of assignments submitted).",
+        "Signed by mentor Thalia Tran.",
+        "Can be added to your portfolio & LinkedIn profile."
+      ],
+      "cta": "ENROLL TO EARN YOUR CERTIFICATE →"
+    },
+    "studentWork": {
+      "heading": "Wireframes Made By Our Students",
+      "group1Caption": "1// Wireframe by Thu Ha, class K01",
+      "group1": ["Main menu", "Loading", "NPC trading", "Result", "Setting", "Skill", "Dialogue", "HUD day", "HUD Night", "HUD Night (2)", "Inventory"],
+      "group2Caption": "2// Wireframe by Ngoc Anh, class K01",
+      "group2": ["Splash screen", "Main Menu", "Loading screen", "Audio", "Confirmation", "Gameplay", "HUD", "Inventory choose", "Option choose", "Inventory", "Shop", "Tooltip"],
+      "closing": "And many more outstanding students!"
+    },
+    "enrollment": {
+      "heading": "Enroll In The Course Today.",
+      "cards": [
+        { "n": "01", "title": "A Game-Making Mindset", "body": "Apply foundational knowledge in game UI design so you can design for any game style." },
+        { "n": "02", "title": "International Pipeline", "body": "Apply an international game UI/UX design process, so you can apply to overseas and remote companies." },
+        { "n": "03", "title": "PC Games: From Casual To AAA", "body": "No two students' final projects are alike — everything depends on your own taste and the game genre you love." },
+        { "n": "04", "title": "Condensed Knowledge + Career & Interview Tips", "body": "Focused, no-fluff knowledge distilled from years working across multinational game dev studios, so students stay right on target." }
+      ],
+      "checklist": [
+        "13 Weeks Of Live Sessions On Discord",
+        "Lifetime Access To Video Lessons",
+        "Lifetime Access To Video Lessons",
+        "Private Discord Community For Students Only",
+        "Free 1:1 Mentorship, Anytime",
+        "Long-Term Support Going Forward",
+        "Certificate Of Completion",
+        "Certificate Of Completion"
+      ],
+      "priceLabel": "Tuition: ",
+      "price": "5,000,000₫",
+      "discount": "15% off for groups of 3 or more",
+      "cta": "Reserve Your Spot"
+    },
+    "faq": {
+      "kicker": "#QUESTIONS",
+      "heading": "Frequently Asked Questions.",
+      "subtitle": "Everything you need to know about our platform and courses.",
+      "contactLink": "CONTACT SUPPORT",
+      "items": [
+        { "q": "Is this course suitable for complete beginners?", "a": "Yes. The course is designed for beginners, with no hand-drawing skills or prior design experience required." },
+        { "q": "What software tools do I need to join?", "a": "Just a computer with Figma installed (the free plan is enough) to follow along and practice throughout the course." },
+        { "q": "Is there a group discount for studio teams?", "a": "Yes, groups of 3 or more get 15% off tuition." },
+        { "q": "Do I get a certificate after finishing?", "a": "Yes. Students who complete the course (at least 70% of assignments) receive a Certificate of Completion signed by mentor Thalia Tran." },
+        { "q": "How long do I have access to the materials?", "a": "You get lifetime access to the video lessons and course materials." },
+        { "q": "Is there a private community for students?", "a": "Yes, students join a private Discord community exclusively for course members." },
+        { "q": "Can I pay in installments?", "a": "Yes, please contact our support team to arrange a payment plan that works for you." },
+        { "q": "What is the refund policy?", "a": "Please contact our support team by email or social media for details on our refund policy." }
       ]
     },
     "contact": {
-      "title": "Contact Us",
-      "subtitle": "Please leave a message and we'll get back to you shortly.",
-      "nameLabel": "Your Name",
-      "namePlaceholder": "Enter name...",
-      "emailLabel": "Email Address",
-      "emailPlaceholder": "name@example.com",
-      "messageLabel": "Message",
-      "messagePlaceholder": "Type message...",
-      "submitButton": "Send Message",
-      "successTitle": "Success!",
-      "successMessage": "Your message has been sent successfully."
+      "kicker": "#CONTACT",
+      "heading": "Still Have Questions →",
+      "emailLabel": "Email",
+      "email": "thalia@gamegabyte.com",
+      "socialLabel": "Social",
+      "social": "@GAMEGABYTEplatform",
+      "form": {
+        "name": "Full Name",
+        "email": "Email Address",
+        "message": "Message",
+        "submit": "SEND MESSAGE",
+        "successMessage": "Thank you! Your message has been sent successfully.",
+        "submitting": "Sending...",
+        "errorMessage": "Something went wrong, please try again."
+      }
     },
     "footer": {
-      "text": "Short description for the footer branding area.",
-      "copyright": "© 2026 Skeleton Project. All rights reserved.",
-      "privacy": "Privacy Policy",
-      "terms": "Terms of Service"
+      "columns": [
+        { "title": "Navigation", "links": ["Home", "Courses", "About Us", "Pricing"] },
+        { "title": "Courses", "links": ["HUD Design", "UX Systems", "Motion", "Micro"] },
+        { "title": "Resources", "links": ["Case Studies", "Blog", "Documentation", "Design Resources"] },
+        { "title": "Legal", "links": ["Privacy", "Terms", "Cookies", "Licenses"] }
+      ],
+      "wordmark": "GAMEGABYTE",
+      "legal": "© 2024 GAMEGABYTE DESIGN PLATFORM. ALL RIGHTS RESERVED.",
+      "socials": ["INSTAGRAM", "TWITTER", "LINKEDIN"]
     }
   }
 }

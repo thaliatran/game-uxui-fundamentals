@@ -1,75 +1,179 @@
 {
   "seo": {
-    "title": "Tiêu đề SEO Trang chủ",
-    "description": "Mô tả SEO của trang web.",
-    "keywords": "landing page, template, skeleton",
+    "title": "Game UXUI Fundamentals — Khoá Học Thiết Kế Giao Diện Game | Gamegabyte",
+    "description": "Khoá học Game UXUI Fundamentals tháng 9/2026. Từ cơ bản đến hệ thống HUD nâng cao, 13 module trang bị toàn bộ kiến thức thiết kế giao diện game, feedback 1:1 cùng giảng viên.",
+    "keywords": "game ui, game ux, thiết kế giao diện game, khoá học game ui, gamegabyte, figma game design",
     "alternateUrl": "/en/"
   },
   "t": {
     "nav": {
-      "logoText": "SKELETON",
-      "services": "Dịch vụ",
-      "about": "Giới thiệu",
-      "contact": "Liên hệ",
+      "logoText": "GAMEGABYTE",
+      "home": "Trang Chủ",
+      "courses": "Khóa Học",
+      "caseStudies": "Nghiên Cứu Tình Huống",
+      "contact": "Liên Hệ",
+      "cta": "ĐĂNG KÝ HỌC",
       "langSwitchText": "English",
       "langSwitchCode": "en"
     },
     "hero": {
-      "badge": "⚡ Nhãn Nổi Bật",
-      "titleHighlight": "Tiêu đề",
-      "titleTail": "Trang chủ của bạn",
-      "subtitle": "Đây là phụ đề giới thiệu ngắn gọn về dự án hoặc landing page của bạn.",
-      "ctaPrimary": "Hành động chính",
-      "ctaSecondary": "Xem thêm",
-      "stats": [
-        { "value": "100+", "label": "Chỉ số A" },
-        { "value": "99%", "label": "Chỉ số B" }
-      ]
+      "kicker": "Online course khóa #03",
+      "title": "GAME UXUI FUNDAMENTALS",
+      "titleAccent": "tháng 9/2026",
+      "bullets": [
+        "13 Tuần Học Trực Tiếp",
+        "Truy Cập Trọn Đời",
+        "Cộng Đồng Discord",
+        "Mentorship 1:1",
+        "Hỗ Trợ Lâu Dài",
+        "Chứng Chỉ Hoàn Thành"
+      ],
+      "cta": "Đăng ký học"
     },
-    "services": {
-      "title": "Dịch Vụ",
-      "subtitle": "Mô tả ngắn gọn về các dịch vụ bạn cung cấp.",
-      "items": [
+    "whoIsThisFor": {
+      "kicker": "#AI PHÙ HỢP",
+      "headingPrefix": "Khoá Học Này Dành Cho ",
+      "headingUnderline": "Bạn",
+      "subtitle": "Bạn không cần biết vẽ tay. Chỉ cần Figma và đam mê với game UI.",
+      "toolBadge": "Tool: FIGMA",
+      "cards": [
         {
-          "icon": "📦",
-          "title": "Dịch vụ 1",
-          "description": "Chi tiết mô tả ngắn gọn về dịch vụ số 1 của bạn."
+          "n": "01",
+          "title": "Graphic Designer",
+          "body": "Bạn đang làm trong ngành sáng tạo và muốn mở rộng kỹ năng sang thiết kế giao diện game chuyên nghiệp."
         },
         {
-          "icon": "🛠️",
-          "title": "Dịch vụ 2",
-          "description": "Chi tiết mô tả ngắn gọn về dịch vụ số 2 của bạn."
+          "n": "02",
+          "title": "Product Designer, UI/UX Designer",
+          "body": "Bạn có nền tảng thiết kế sản phẩm và muốn chuyển sang mảng game UI — một thị trường đang bùng nổ."
+        },
+        {
+          "n": "03",
+          "title": "Game Artist",
+          "body": "Bạn đến từ lĩnh vực khác nhưng có passion với game và muốn bắt đầu sự nghiệp trong game UI design."
+        },
+        {
+          "n": "04",
+          "title": "Sinh Viên ngành Thiết Kế Đồ Họa",
+          "body": "Bạn đang học thiết kế và muốn đi sâu vào game UI để tạo lợi thế cạnh tranh trong portfolio tốt nghiệp."
         }
+      ],
+      "reassurance": "✦ Không yêu cầu kinh nghiệm vẽ tay · Chỉ cần Figma · Phù hợp cho người mới đến intermediate"
+    },
+    "syllabus": {
+      "kicker": "#CHƯƠNG TRÌNH",
+      "heading": "Chương Trình học (Syllabus).",
+      "sub1": "20% UX - 80% UI. Sau khóa học, học viên sẽ có một portfolio mạnh mẽ để ứng tuyển vào các công ty game",
+      "sub2": "Từ cơ bản game UI đến hệ thống HUD nâng cao, 13 module trang bị toàn bộ kiến thức nền tảng thiết kế giao diện game.",
+      "modules": [
+        { "n": "01", "title": "Introduction to Game UI/UX, Styles & Moodboard", "body": "Khám phá ngôn ngữ hình ảnh của giao diện game và xây dựng moodboard đầu tiên của bạn.", "tags": ["Nền Tảng", "Thiết Kế Hình Ảnh", "Moodboard"] },
+        { "n": "02", "title": "Setup Frames, Wireframing a Game MVP (1)", "body": "Thiết lập môi trường Figma và wireframe màn hình game đầu tiên của bạn.", "tags": ["Figma", "Wireframe", "MVP"] },
+        { "n": "03", "title": "Wireframing a Game MVP (2)", "body": "Tiếp tục xây dựng game MVP với kỹ thuật wireframe nâng cao và flow.", "tags": ["Bố Cục", "Luồng", "Di Động"] },
+        { "n": "04", "title": "Hệ Thống Thiết Kế Game: Bố Cục PC & Typography", "body": "Xây dựng hệ thống chữ có thể mở rộng và lưới bố cục cho giao diện game PC.", "tags": ["Typography", "Lưới", "PC"] },
+        { "n": "05", "title": "Hệ Thống Thiết Kế Game: Màu Sắc, Gradient & Background", "body": "Phát triển bảng màu nhất quán với gradient và nền không khí.", "tags": ["Màu Sắc", "Gradient", "Không Khí"] },
+        { "n": "06", "title": "Hệ Thống Thiết Kế Game: Icons & Buttons", "body": "Thiết kế thư viện icon nhất quán và trạng thái nút tương tác cho game.", "tags": ["Biểu Tượng", "Thành Phần", "Nút Bấm"] },
+        { "n": "07", "title": "Main Menu & Player HUD", "body": "Xây dựng thanh trạng thái, minimap, thanh kỹ năng và hệ thống crosshair dùng trong các game AAA.", "tags": ["HUD", "Điều Hướng", "Thanh Trạng Thái"] },
+        { "n": "08", "title": "Overlay: Inventory, Pause & Loading Screens", "body": "Thiết kế bộ màn hình phủ hoàn chỉnh với hiệu ứng chuyển tiếp mượt mà.", "tags": ["Màn Hình Phủ", "UX", "Phản Hồi"] },
+        { "n": "09", "title": "Modals & Popups", "body": "Tạo hộp xác nhận, tooltip và hệ thống popup cảm giác tự nhiên trong game.", "tags": ["Hộp Thoại", "Tương Tác", "Hoàn Thiện"] },
+        { "n": "10", "title": "Trang Bị & Cài Đặt", "body": "Thiết kế giao diện chọn trang bị và bảng cài đặt dễ tiếp cận.", "tags": ["Cài Đặt", "UX", "Khả Năng Tiếp Cận"] },
+        { "n": "11", "title": "Prototype & Trình Bày Portfolio", "body": "Đưa game UI vào cuộc sống với Figma prototyping và trình bày tác phẩm của bạn.", "tags": ["Prototype", "Portfolio", "Figma"] },
+        { "n": "12", "title": "Trình Bày Portfolio (2)", "body": "Tinh chỉnh, lặp lại và trình bày một tác phẩm portfolio sẵn sàng sản xuất.", "tags": ["Portfolio", "Trình Bày", "Đánh Giá"] },
+        { "n": "+13", "title": "Mẹo / Thủ Thuật / Chuẩn Bị Phỏng Vấn (Bonus)", "body": "Bí mật ngành, mẹo freelance và cách tìm được công việc game UI đầu tiên.", "tags": ["Bonus", "Sự Nghiệp", "Phỏng Vấn"] }
       ]
     },
-    "about": {
-      "title": "Giới thiệu",
-      "subtitle": "Thông tin về dự án của chúng tôi",
-      "description": "Mô tả chi tiết hơn về dự án, lịch sử phát triển hoặc định hướng hoạt động.",
-      "highlights": [
-        "Đặc điểm nổi bật số 1",
-        "Đặc điểm nổi bật số 2",
-        "Đặc điểm nổi bật số 3"
+    "feedback": {
+      "kicker": "ĐẶC QUYỀN ĐỘC ĐÁNG",
+      "heading": "Feedback 1:1 Cùng Giảng Viên. Bất Cứ Lúc Nào.",
+      "body": "Khi nào bạn cần, hãy nộp bài và nhận phản hồi 1:1 chi tiết từ giảng viên Thalia Tran. Không giới hạn buổi, không phát sinh thêm chi phí. Đây là cơ hội để bạn hoàn thiện portfolio theo tiêu chuẩn chuyên nghiệp cao nhất.",
+      "features": ["Không Giới Hạn Buổi", "Hoàn Toàn Miễn Phí", "Tập Trung Portfolio"],
+      "statValue": "100%",
+      "statCaption": "học viên hài lòng với chất lượng phản hồi"
+    },
+    "certificate": {
+      "kicker": "#CHỨNG CHỈ",
+      "heading": "Nhận Chứng Chỉ Hoàn Thành",
+      "body": "Sau khi hoàn thành tất cả 13 buổi học và dự án cuối cùng, học viên được nhận Chứng Chỉ Hoàn Thành",
+      "checklist": [
+        "Trao sau khi hoàn thành khóa (Có làm bài tập ít nhất 70%).",
+        "Ký bởi giảng viên Thalia Tran.",
+        "Có thể thêm vào portfolio & hồ sơ LinkedIn của bạn."
+      ],
+      "cta": "ĐĂNG KÝ ĐỂ NHẬN CHỨNG CHỈ →"
+    },
+    "studentWork": {
+      "heading": "Wireframe Do Học Viên Thực Hiện",
+      "group1Caption": "1// Wireframe thực hiện bởi Thu Hà từ lớp K01",
+      "group1": ["Main menu", "Loading", "NPC trading", "Result", "Setting", "Skill", "Dialogue", "HUD day", "HUD Night", "HUD Night (2)", "Inventory"],
+      "group2Caption": "2// Wireframe thực hiện bởi Ngọc Anh từ lớp K01",
+      "group2": ["Splash screen", "Main Menu", "Loading screen", "Audio", "Confirmation", "Gameplay", "HUD", "Inventory choose", "Option choose", "Inventory", "Shop", "Tooltip"],
+      "closing": "Và còn nhiều học viên xuất sắc khác!"
+    },
+    "enrollment": {
+      "heading": "Đăng Ký Khóa Học Hôm Nay.",
+      "cards": [
+        { "n": "01", "title": "Mindset làm game", "body": "Ứng dụng kiến thức nền tảng trong thiết kế game UI để bạn có thể thiết kế được bất kỳ loại game style nào" },
+        { "n": "02", "title": "Pineline quốc tế", "body": "Ứng dụng quy trình thiết kế game UIUX theo pineline quốc tế, bạn có thể apply công việc cho các công ty nước ngoài và remote." },
+        { "n": "03", "title": "Game PC: Từ Casual đến AAA", "body": "Sản phẩm kết khóa không học viên nào giống học viên nào, tất cả đều tùy thuộc vào khẩu vị và sở thích vào bất kì thể loại game nào của các bạn" },
+        { "n": "04", "title": "Kiến thức cô đọng + Tips khi đi làm, phỏng vấn,...", "body": "Kiến thức cô đọng, không lan man, được đúc kết qua nhiều năm làm việc trong môi trường game dev ở nhiều công ty đa quốc gia của giảng viên, giúp học viên đi đúng trọng tâm " }
+      ],
+      "checklist": [
+        "13 Tuần Học Trực Tiếp online trên Discord",
+        "Truy Cập Trọn Đời Video bài giảng",
+        "Truy Cập Trọn Đời Video bài giảng",
+        "Cộng Đồng Discord Private chỉ cho học viên",
+        "Mentorship 1:1 miễn phí bất cứ lúc nào",
+        "Nhận support lâu dài trong tương lai",
+        "Chứng Chỉ Hoàn Thành",
+        "Chứng Chỉ Hoàn Thành"
+      ],
+      "priceLabel": "Học phí: ",
+      "price": "5,000,000đ",
+      "discount": "Giảm 15% cho nhóm đăng ký từ 3 người",
+      "cta": "Đăng ký giữ chỗ"
+    },
+    "faq": {
+      "kicker": "#CÂU HỎI",
+      "heading": "Câu Hỏi Thường Gặp.",
+      "subtitle": "Mọi thứ bạn cần biết về nền tảng và các khóa học của chúng tôi.",
+      "contactLink": "LIÊN HỆ HỖ TRỢ",
+      "items": [
+        { "q": "Khóa học này có phù hợp với người mới hoàn toàn không?", "a": "Có. Khoá học được thiết kế cho người mới bắt đầu, không yêu cầu kỹ năng vẽ tay hay kinh nghiệm thiết kế trước đó." },
+        { "q": "Tôi cần những công cụ phần mềm nào để tham gia?", "a": "Bạn chỉ cần một máy tính có cài Figma (bản miễn phí là đủ) để theo học và thực hành trong suốt khoá." },
+        { "q": "Có giảm giá nhóm cho các đội studio không?", "a": "Có, nhóm đăng ký từ 3 người trở lên sẽ được giảm 15% học phí." },
+        { "q": "Tôi có nhận được chứng chỉ khi hoàn thành không?", "a": "Có. Học viên hoàn thành khóa học (làm bài tập ít nhất 70%) sẽ nhận Chứng Chỉ Hoàn Thành ký bởi giảng viên Thalia Tran." },
+        { "q": "Tôi có quyền truy cập tài liệu trong bao lâu?", "a": "Bạn có quyền truy cập trọn đời vào video bài giảng và tài liệu của khóa học." },
+        { "q": "Có cộng đồng riêng cho học viên không?", "a": "Có, học viên được tham gia cộng đồng Discord riêng tư chỉ dành cho học viên của khóa học." },
+        { "q": "Tôi có thể thanh toán theo đợt không?", "a": "Có, bạn có thể liên hệ đội ngũ hỗ trợ để sắp xếp phương án thanh toán theo đợt phù hợp." },
+        { "q": "Chính sách hoàn tiền là gì?", "a": "Vui lòng liên hệ đội ngũ hỗ trợ qua email hoặc mạng xã hội để được tư vấn chi tiết về chính sách hoàn tiền." }
       ]
     },
     "contact": {
-      "title": "Liên hệ",
-      "subtitle": "Vui lòng để lại thông tin để chúng tôi liên hệ lại.",
-      "nameLabel": "Tên của bạn",
-      "namePlaceholder": "Nhập họ tên...",
-      "emailLabel": "Địa chỉ Email",
-      "emailPlaceholder": "name@example.com",
-      "messageLabel": "Tin nhắn",
-      "messagePlaceholder": "Nội dung lời nhắn...",
-      "submitButton": "Gửi tin nhắn",
-      "successTitle": "Thành công!",
-      "successMessage": "Thông điệp của bạn đã được gửi đi thành công."
+      "kicker": "#LIÊN HỆ",
+      "heading": "Nếu còn câu hỏi →",
+      "emailLabel": "Email",
+      "email": "thalia@gamegabyte.com",
+      "socialLabel": "Mạng Xã Hội",
+      "social": "@GAMEGABYTEplatform",
+      "form": {
+        "name": "Họ Và Tên",
+        "email": "Địa Chỉ Email",
+        "message": "Tin Nhắn",
+        "submit": "GỬI TIN NHẮN",
+        "successMessage": "Cảm ơn bạn! Tin nhắn đã được gửi thành công.",
+        "submitting": "Đang gửi...",
+        "errorMessage": "Có lỗi xảy ra, vui lòng thử lại."
+      }
     },
     "footer": {
-      "text": "Mô tả ngắn gọn về chân trang.",
-      "copyright": "© 2026 Dự án Skeleton. Bảo lưu mọi quyền.",
-      "privacy": "Chính sách bảo mật",
-      "terms": "Điều khoản dịch vụ"
+      "columns": [
+        { "title": "Điều Hướng", "links": ["Trang Chủ", "Khóa Học", "Về Chúng Tôi", "Giá Cả"] },
+        { "title": "Khóa Học", "links": ["Thiết Kế HUD", "Hệ Thống UX", "Chuyển Động", "Micro"] },
+        { "title": "Tài Nguyên", "links": ["Nghiên Cứu Tình Huống", "Blog", "Tài Liệu", "Tài Nguyên Thiết Kế"] },
+        { "title": "Pháp Lý", "links": ["Bảo Mật", "Điều Khoản", "Cookies", "Giấy Phép"] }
+      ],
+      "wordmark": "GAMEGABYTE",
+      "legal": "© 2024 NỀN TẢNG THIẾT KẾ GAMEGABYTE. BẢO LƯU MỌI QUYỀN.",
+      "socials": ["INSTAGRAM", "TWITTER", "LINKEDIN"]
     }
   }
 }

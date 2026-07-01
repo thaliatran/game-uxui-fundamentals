@@ -1,44 +1,41 @@
-<section class="contact-section" id="contact">
-  <div class="contact-glow"></div>
-  <div class="container">
-    <div class="contact-card-wrapper animate-on-scroll">
-      <div class="contact-header">
-        <h2 class="section-title"><%= t.contact.title %></h2>
-        <p class="section-subtitle"><%= t.contact.subtitle %></p>
-      </div>
-      
-      <div class="contact-form-container">
-        <form id="contact-form" class="contact-form">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="form-name"><%= t.contact.nameLabel %></label>
-              <input type="text" id="form-name" required placeholder="<%= t.contact.namePlaceholder %>">
-            </div>
-            <div class="form-group">
-              <label for="form-email"><%= t.contact.emailLabel %></label>
-              <input type="email" id="form-email" required placeholder="<%= t.contact.emailPlaceholder %>">
-            </div>
-          </div>
-          
-          <div class="form-group">
-            <label for="form-message"><%= t.contact.messageLabel %></label>
-            <textarea id="form-message" rows="5" required placeholder="<%= t.contact.messagePlaceholder %>"></textarea>
-          </div>
-          
-          <div class="form-actions">
-            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
-              <span class="btn-text"><%= t.contact.submitButton %></span>
-              <span class="btn-loader"></span>
-            </button>
-          </div>
-        </form>
-        
-        <div id="contact-success" class="contact-success-card" style="display: none;">
-          <div class="success-icon">✓</div>
-          <h3 class="success-title"><%= t.contact.successTitle %></h3>
-          <p class="success-message"><%= t.contact.successMessage %></p>
+<section class="contact" id="contact">
+  <div class="container contact__content">
+    <div class="contact__left">
+      <p class="contact__kicker"><%= t.contact.kicker %></p>
+      <h2 class="contact__heading"><%= t.contact.heading %></h2>
+
+      <div class="contact__info">
+        <div class="contact__info-item">
+          <p class="contact__info-label"><%= t.contact.emailLabel %></p>
+          <p class="contact__info-value"><%= t.contact.email %></p>
+        </div>
+        <div class="contact__info-item">
+          <p class="contact__info-label"><%= t.contact.socialLabel %></p>
+          <p class="contact__info-value"><%= t.contact.social %></p>
         </div>
       </div>
     </div>
+
+    <form class="contact__form" id="contact-form">
+      <div class="contact__form-row">
+        <div class="contact__field">
+          <label for="contact-name"><%= t.contact.form.name %></label>
+          <input type="text" id="contact-name" name="name" required>
+        </div>
+        <div class="contact__field">
+          <label for="contact-email"><%= t.contact.form.email %></label>
+          <input type="email" id="contact-email" name="email" required>
+        </div>
+      </div>
+
+      <div class="contact__field contact__field--message">
+        <label for="contact-message"><%= t.contact.form.message %></label>
+        <textarea id="contact-message" name="message" rows="4"></textarea>
+      </div>
+
+      <button type="submit" class="contact__submit" data-submitting-text="<%= t.contact.form.submitting %>"><%= t.contact.form.submit %></button>
+      <p class="contact__success" id="contact-success" hidden><%= t.contact.form.successMessage %></p>
+      <p class="contact__error" id="contact-error" hidden><%= t.contact.form.errorMessage %></p>
+    </form>
   </div>
 </section>
