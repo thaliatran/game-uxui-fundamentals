@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const contactForm = document.getElementById('contact-form');
   const successMessage = document.getElementById('contact-success');
   const errorMessage = document.getElementById('contact-error');
-  const CONTACT_ENDPOINT = 'https://subscription-courses.gamegabyte.com';
+  const CONTACT_ENDPOINT = 'https://gamegabyte-course-subs.nguyenthanhson162001.workers.dev/';
 
   if (contactForm && successMessage && errorMessage) {
     const submitButton = contactForm.querySelector('.contact__submit');
