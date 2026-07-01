@@ -1,0 +1,36 @@
+<section class="about-section" id="about">
+  <div class="container about-container">
+    <div class="about-visual animate-on-scroll">
+      <div class="visual-card-wrapper">
+        <div class="visual-card visual-card-main">
+          <div class="card-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="card-content">
+            <div class="placeholder-visual">
+              <span class="placeholder-icon">🚀</span>
+              <p class="placeholder-text">Visual Placeholder</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="about-content animate-on-scroll">
+      <span class="section-tag"><%= t.about.title %></span>
+      <h2 class="section-title text-left"><%= t.about.subtitle %></h2>
+      <p class="about-description"><%= t.about.description %></p>
+      
+      <ul class="about-highlights">
+        <% t.about.highlights.forEach(function(highlight) { %>
+          <li>
+            <span class="checkmark-icon">✓</span>
+            <span class="highlight-text"><%= highlight %></span>
+          </li>
+        <% }); %>
+      </ul>
+    </div>
+  </div>
+</section>

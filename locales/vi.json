@@ -1,0 +1,75 @@
+{
+  "seo": {
+    "title": "Tiêu đề SEO Trang chủ",
+    "description": "Mô tả SEO của trang web.",
+    "keywords": "landing page, template, skeleton",
+    "alternateUrl": "/en/"
+  },
+  "t": {
+    "nav": {
+      "logoText": "SKELETON",
+      "services": "Dịch vụ",
+      "about": "Giới thiệu",
+      "contact": "Liên hệ",
+      "langSwitchText": "English",
+      "langSwitchCode": "en"
+    },
+    "hero": {
+      "badge": "⚡ Nhãn Nổi Bật",
+      "titleHighlight": "Tiêu đề",
+      "titleTail": "Trang chủ của bạn",
+      "subtitle": "Đây là phụ đề giới thiệu ngắn gọn về dự án hoặc landing page của bạn.",
+      "ctaPrimary": "Hành động chính",
+      "ctaSecondary": "Xem thêm",
+      "stats": [
+        { "value": "100+", "label": "Chỉ số A" },
+        { "value": "99%", "label": "Chỉ số B" }
+      ]
+    },
+    "services": {
+      "title": "Dịch Vụ",
+      "subtitle": "Mô tả ngắn gọn về các dịch vụ bạn cung cấp.",
+      "items": [
+        {
+          "icon": "📦",
+          "title": "Dịch vụ 1",
+          "description": "Chi tiết mô tả ngắn gọn về dịch vụ số 1 của bạn."
+        },
+        {
+          "icon": "🛠️",
+          "title": "Dịch vụ 2",
+          "description": "Chi tiết mô tả ngắn gọn về dịch vụ số 2 của bạn."
+        }
+      ]
+    },
+    "about": {
+      "title": "Giới thiệu",
+      "subtitle": "Thông tin về dự án của chúng tôi",
+      "description": "Mô tả chi tiết hơn về dự án, lịch sử phát triển hoặc định hướng hoạt động.",
+      "highlights": [
+        "Đặc điểm nổi bật số 1",
+        "Đặc điểm nổi bật số 2",
+        "Đặc điểm nổi bật số 3"
+      ]
+    },
+    "contact": {
+      "title": "Liên hệ",
+      "subtitle": "Vui lòng để lại thông tin để chúng tôi liên hệ lại.",
+      "nameLabel": "Tên của bạn",
+      "namePlaceholder": "Nhập họ tên...",
+      "emailLabel": "Địa chỉ Email",
+      "emailPlaceholder": "name@example.com",
+      "messageLabel": "Tin nhắn",
+      "messagePlaceholder": "Nội dung lời nhắn...",
+      "submitButton": "Gửi tin nhắn",
+      "successTitle": "Thành công!",
+      "successMessage": "Thông điệp của bạn đã được gửi đi thành công."
+    },
+    "footer": {
+      "text": "Mô tả ngắn gọn về chân trang.",
+      "copyright": "© 2026 Dự án Skeleton. Bảo lưu mọi quyền.",
+      "privacy": "Chính sách bảo mật",
+      "terms": "Điều khoản dịch vụ"
+    }
+  }
+}

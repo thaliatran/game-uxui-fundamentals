@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="<%= currentLocale %>">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= seo.title %></title>
+  <meta name="description" content="<%= seo.description %>">
+  <meta name="keywords" content="<%= seo.keywords %>">
+  <meta name="robots" content="index, follow">
+  
+  <!-- SEO Alternate URLs for Multi-language (Absolute URLs are Google SEO best practice) -->
+  <link rel="alternate" hreflang="vi" href="https://gamegabyte.studio/" />
+  <link rel="alternate" hreflang="en" href="https://gamegabyte.studio/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://gamegabyte.studio/" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Style (Vite will bundle/inline this) -->
+  <link rel="stylesheet" href="/src/style.css">
+
+  <!-- Smart Client-side Redirection for Browser Language -->
+  <script>
+    (function() {
+      const currentLocale = '<%= currentLocale %>';
+      const savedLang = localStorage.getItem('gamegabyte-lang');
+      
+      // Check if we are running in local file protocol (file://) or dev server
+      const isLocal = window.location.protocol === 'file:' || 
+                      window.location.hostname === 'localhost' || 
+                      window.location.hostname === '127.0.0.1';
+      
+      if (isLocal) {
+        // Skip automatic redirection for local development to allow manual switching/testing easily
+        return;
+      }
+      
+      // Perform redirect based on saved preference or browser default language
+      if (currentLocale === 'vi') {
+        if (savedLang === 'en') {
+          window.location.replace('/en/');
+        } else if (!savedLang) {
+          const browserLang = navigator.language || navigator.userLanguage || '';
+          if (browserLang.toLowerCase().startsWith('en')) {
+            window.location.replace('/en/');
+          }
+        }
+      } else if (currentLocale === 'en') {
+        if (savedLang === 'vi') {
+          window.location.replace('/');
+        }
+      }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <%- include('sections/header.html') %>
+
+  <!-- Main Content Sections -->
+  <main>
+    <%- include('sections/hero.html') %>
+    <%- include('sections/features.html') %>
+    <%- include('sections/about.html') %>
+    <%- include('sections/contact.html') %>
+  </main>
+
+  <!-- Footer Section -->
+  <%- include('sections/footer.html') %>
+
+  <!-- Client-Side Interactivity (Vite will bundle/inline this) -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

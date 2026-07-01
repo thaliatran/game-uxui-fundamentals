@@ -1,0 +1,37 @@
+<section class="hero-section" id="hero">
+  <div class="hero-glow hero-glow-1"></div>
+  <div class="hero-glow hero-glow-2"></div>
+  
+  <div class="container hero-container">
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-in">
+        <%= t.hero.badge %>
+      </div>
+      
+      <h1 class="hero-title animate-slide-up">
+        <span class="highlight"><%= t.hero.titleHighlight %></span> <br>
+        <%= t.hero.titleTail %>
+      </h1>
+      
+      <p class="hero-subtitle animate-slide-up-delayed">
+        <%= t.hero.subtitle %>
+      </p>
+      
+      <div class="hero-actions animate-fade-in-delayed">
+        <a href="#contact" class="btn btn-primary"><%= t.hero.ctaPrimary %></a>
+        <a href="#services" class="btn btn-secondary"><%= t.hero.ctaSecondary %></a>
+      </div>
+    </div>
+    
+    <div class="hero-stats animate-fade-in-delayed">
+      <div class="stats-grid">
+        <% t.hero.stats.forEach(function(stat) { %>
+          <div class="stat-card">
+            <h3 class="stat-value"><%= stat.value %></h3>
+            <p class="stat-label"><%= stat.label %></p>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+  </div>
+</section>

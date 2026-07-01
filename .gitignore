@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Generated EJS build entry points (source is in templates/)
+/index.html
+/en/index.html
+/en/
+
+# Build outputs
+dist/
+
+# Local env files
+.env*.local
+
+# OS files
+.DS_Store
+Thumbs.db

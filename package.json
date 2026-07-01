@@ -1,0 +1,17 @@
+{
+  "name": "course-0926-landing-page",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "compile": "node compile.js",
+    "dev": "npm run compile && vite",
+    "build": "node build.js",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "ejs": "^3.1.10",
+    "vite": "^5.3.1",
+    "vite-plugin-singlefile": "^2.0.1"
+  }
+}

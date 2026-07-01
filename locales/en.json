@@ -1,0 +1,75 @@
+{
+  "seo": {
+    "title": "Home Page SEO Title",
+    "description": "SEO description for your website.",
+    "keywords": "landing page, template, skeleton",
+    "alternateUrl": "/"
+  },
+  "t": {
+    "nav": {
+      "logoText": "SKELETON",
+      "services": "Services",
+      "about": "About",
+      "contact": "Contact",
+      "langSwitchText": "Tiếng Việt",
+      "langSwitchCode": "vi"
+    },
+    "hero": {
+      "badge": "⚡ Featured Tag",
+      "titleHighlight": "Title",
+      "titleTail": "For Your Landing Page",
+      "subtitle": "This is a brief subtitle introducing your product, service, or campaign.",
+      "ctaPrimary": "Primary Action",
+      "ctaSecondary": "Learn More",
+      "stats": [
+        { "value": "100+", "label": "Metric A" },
+        { "value": "99%", "label": "Metric B" }
+      ]
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "A brief overview of the services you provide.",
+      "items": [
+        {
+          "icon": "📦",
+          "title": "Service 1",
+          "description": "A short details description for service number 1."
+        },
+        {
+          "icon": "🛠️",
+          "title": "Service 2",
+          "description": "A short details description for service number 2."
+        }
+      ]
+    },
+    "about": {
+      "title": "About Us",
+      "subtitle": "Information about our project",
+      "description": "Detailed description of your project history, goal, or mission statement.",
+      "highlights": [
+        "Key highlight number 1",
+        "Key highlight number 2",
+        "Key highlight number 3"
+      ]
+    },
+    "contact": {
+      "title": "Contact Us",
+      "subtitle": "Please leave a message and we'll get back to you shortly.",
+      "nameLabel": "Your Name",
+      "namePlaceholder": "Enter name...",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "name@example.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Type message...",
+      "submitButton": "Send Message",
+      "successTitle": "Success!",
+      "successMessage": "Your message has been sent successfully."
+    },
+    "footer": {
+      "text": "Short description for the footer branding area.",
+      "copyright": "© 2026 Skeleton Project. All rights reserved.",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  }
+}
