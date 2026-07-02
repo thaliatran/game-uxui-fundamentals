@@ -243,3 +243,10 @@ test('instructor photo banner renders caption', () => {
   assert.ok(vi.includes('id="instructor-photo-banner"') && vi.includes('SOUNDS OF JOY'), 'vi photo banner missing content');
   assert.ok(en.includes('Being an MC at Gameloft Christmas event 2022'), 'en photo banner missing caption');
 });
+
+test('instructor achievement and teaching cert sections render', () => {
+  const { vi, en } = compileAndReadInstructor();
+  assert.ok(vi.includes('id="instructor-achievement"') && vi.includes('Thành tích nổi bật') && vi.includes('UIPEEPS COMMUNITY'), 'vi achievement missing content');
+  assert.ok(vi.includes('id="instructor-teaching-cert"') && vi.includes('Nghiệp vụ Sư phạm') && vi.includes('IELTS 7.0'), 'vi teaching cert missing content');
+  assert.ok(en.includes('Notable Achievements') && en.includes('Teaching Qualification'), 'en headings missing');
+});

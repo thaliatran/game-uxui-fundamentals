@@ -1596,3 +1596,13 @@ button {
   font-size: 0.75rem;
   color: #ffffff;
 }
+
+/* -------------------------------------------------------------
+ * 17. INSTRUCTOR CERTIFICATE — REVERSE MODIFIER
+ * (reuses the existing .certificate component from section 6)
+ * ------------------------------------------------------------- */
+@media (min-width: 1025px) {
+  .certificate--reverse .certificate__content {
+    flex-direction: row-reverse;
+  }
+}

@@ -203,7 +203,27 @@
         ],
         "videoCard": { "caption1": "THINH SUY - 50M views", "caption2": "Video Animation: Thalia Tran" }
       },
-      "photoBanner": { "caption": "Làm MC tại sự kiện Giáng Sinh Gameloft 2022: SOUNDS OF JOY" }
+      "photoBanner": { "caption": "Làm MC tại sự kiện Giáng Sinh Gameloft 2022: SOUNDS OF JOY" },
+      "achievement": {
+        "kicker": "#CHỨNG CHỈ",
+        "heading": "Thành tích nổi bật",
+        "checklist": [
+          "Top 5 featured UI Artists by UIPEEPS COMMUNITY (2025)",
+          "Nhận giải thưởng MVP tại Gameloft Hall of Fame (2023)",
+          "Top 10 featured animators of the week by Lottieflies (2020)",
+          "Hit Video animation maker: MỘT ĐÊM SAY (X) - THỊNH SUY đạt ~50 triệu views (2018)"
+        ],
+        "photoCaption": "Reward Gameloft Hall of Fame 2023"
+      },
+      "teachingCert": {
+        "kicker": "#CHỨNG CHỈ",
+        "heading": "Nghiệp vụ Sư phạm",
+        "checklist": [
+          "Tốt nghiệp Cử nhân Sư phạm đào tạo theo chương trình Bachelor of Arts in TESOL được verify bởi AUN-QA (ASEAN University Network - Quality Assurance) - trường Đại học Sư Phạm Kỹ Thuật TP.HCM.",
+          "Thực tập giảng dạy tại Malaysia - Trường Đại học Khoa học Malaysia - Universiti teknologi Malaysia",
+          "IELTS 7.0"
+        ]
+      }
     }
   }
 }

@@ -203,7 +203,27 @@
         ],
         "videoCard": { "caption1": "THINH SUY - 50M views", "caption2": "Video Animation: Thalia Tran" }
       },
-      "photoBanner": { "caption": "Being an MC at Gameloft Christmas event 2022: SOUNDS OF JOY" }
+      "photoBanner": { "caption": "Being an MC at Gameloft Christmas event 2022: SOUNDS OF JOY" },
+      "achievement": {
+        "kicker": "#CERTIFICATE",
+        "heading": "Notable Achievements",
+        "checklist": [
+          "Top 5 featured UI Artists by UIPEEPS COMMUNITY (2025)",
+          "MVP Award at Gameloft Hall of Fame (2023)",
+          "Top 10 featured animators of the week by Lottieflies (2020)",
+          "Hit video animation maker: MỘT ĐÊM SAY (X) - THỊNH SUY reached ~50M views (2018)"
+        ],
+        "photoCaption": "Reward Gameloft Hall of Fame 2023"
+      },
+      "teachingCert": {
+        "kicker": "#CERTIFICATE",
+        "heading": "Teaching Qualification",
+        "checklist": [
+          "Graduated with a Bachelor of Arts in TESOL, verified by AUN-QA (ASEAN University Network - Quality Assurance) - Ho Chi Minh City University of Technology and Education.",
+          "Teaching practicum in Malaysia - Universiti Teknologi Malaysia",
+          "IELTS 7.0"
+        ]
+      }
     }
   }
 }

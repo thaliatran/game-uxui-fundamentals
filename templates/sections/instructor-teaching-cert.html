@@ -1,0 +1,19 @@
+<section class="certificate certificate--reverse" id="instructor-teaching-cert">
+  <div class="container certificate__content">
+    <div class="certificate__left">
+      <p class="certificate__kicker"><%= t.instructor.teachingCert.kicker %></p>
+      <h2 class="certificate__heading"><%= t.instructor.teachingCert.heading %></h2>
+      <ul class="certificate__checklist">
+        <% t.instructor.teachingCert.checklist.forEach(function(item) { %>
+          <li class="certificate__check-item">
+            <span class="certificate__check-icon">✓</span>
+            <span><%= item %></span>
+          </li>
+        <% }); %>
+      </ul>
+    </div>
+    <div class="certificate__right">
+      <img src="/src/assets/instructor/teaching-certificate.png" alt="<%= t.instructor.teachingCert.heading %>" width="433" height="612">
+    </div>
+  </div>
+</section>
