@@ -223,6 +223,15 @@
           "Teaching practicum in Malaysia - Universiti Teknologi Malaysia",
           "IELTS 7.0"
         ]
+      },
+      "talks": {
+        "kicker": "#Work experience",
+        "heading": "Speaker",
+        "entries": [
+          { "title": "Howard Le Talkshow: From Product Designer to game UI Design", "meta": "Online Event hosted by Howard Le • 28/2/2026", "body": "A deep-dive talkshow on the real journey of becoming a Game UI Designer, from personal experiences and industry insights to collaboration mindset, Game UI thinking, and the truth about salary & hiring expectations.", "tags": ["Online Event", "Talkshow", "Game UI/UX", "Career"] },
+          { "title": "Real to Realm Workshop", "meta": "University of Science, Vietnam National University Ho Chi Minh City • 28/12/2025", "body": "A hands-on workshop introducing game UI/UX fundamentals and guiding students from traditional design thinking to immersive, interactive game experiences.", "tags": ["Workshop", "Game UI/UX", "Education", "Hands-on"] },
+          { "title": "Creativity with Figma Slides, Draw, Site & Buzz", "meta": "Friend of Figma HCM • 28/6/2025", "body": "A practical talk on applying Figma Draw to Game UI design, showcasing real-world workflows for building immersive player interfaces.", "tags": ["Virtual Event", "Figma", "Game UI/UX", "Workflow"] }
+        ]
       }
     }
   }

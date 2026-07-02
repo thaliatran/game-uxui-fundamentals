@@ -250,3 +250,10 @@ test('instructor achievement and teaching cert sections render', () => {
   assert.ok(vi.includes('id="instructor-teaching-cert"') && vi.includes('Nghiệp vụ Sư phạm') && vi.includes('IELTS 7.0'), 'vi teaching cert missing content');
   assert.ok(en.includes('Notable Achievements') && en.includes('Teaching Qualification'), 'en headings missing');
 });
+
+test('instructor talks renders all 3 speaking engagements', () => {
+  const { vi, en } = compileAndReadInstructor();
+  assert.ok(vi.includes('id="instructor-talks"') && vi.includes('Diễn giả'), 'vi talks section missing');
+  assert.ok(vi.includes('Howard Le Talkshow') && vi.includes('Real to Realm Workshop') && vi.includes('Figma Slides, Draw, Site'), 'vi talk entries missing');
+  assert.ok(en.includes('Speaker'), 'en talks heading missing');
+});

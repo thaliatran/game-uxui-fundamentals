@@ -1,0 +1,39 @@
+<section class="instructor-talks" id="instructor-talks">
+  <div class="container">
+    <div class="instructor-talks__header">
+      <p class="instructor-talks__kicker"><%= t.instructor.talks.kicker %></p>
+      <h2 class="instructor-talks__heading"><%= t.instructor.talks.heading %></h2>
+    </div>
+
+    <% var featured = t.instructor.talks.entries[0]; %>
+    <div class="instructor-talks__featured">
+      <div class="instructor-talks__card">
+        <img src="/src/assets/instructor/talk-01.png" alt="<%= featured.title %>" width="1408" height="387">
+        <p class="instructor-talks__title"><%= featured.title %></p>
+        <p class="instructor-talks__meta"><%= featured.meta %></p>
+        <p class="instructor-talks__body"><%= featured.body %></p>
+        <div class="instructor-talks__tags">
+          <% featured.tags.forEach(function(tag) { %>
+            <span class="instructor-talks__tag"><%= tag %></span>
+          <% }); %>
+        </div>
+      </div>
+    </div>
+
+    <div class="instructor-talks__grid">
+      <% [t.instructor.talks.entries[1], t.instructor.talks.entries[2]].forEach(function(talk, i) { %>
+        <div class="instructor-talks__card">
+          <img src="/src/assets/instructor/talk-<%= String(i + 2).padStart(2, '0') %>.png" alt="<%= talk.title %>" width="688" height="387">
+          <p class="instructor-talks__title"><%= talk.title %></p>
+          <p class="instructor-talks__meta"><%= talk.meta %></p>
+          <p class="instructor-talks__body"><%= talk.body %></p>
+          <div class="instructor-talks__tags">
+            <% talk.tags.forEach(function(tag) { %>
+              <span class="instructor-talks__tag"><%= tag %></span>
+            <% }); %>
+          </div>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
