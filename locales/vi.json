@@ -202,7 +202,8 @@
           { "n": "07", "title": "Product Designer", "meta": "Simplamo • January 2018 - November 2021 • Vietnam", "bullets": ["Took full responsibility for designing the user interface and user experience of mobile and web applications, with a focus on Software-as-a-Service (SaaS) products.", "Fully responsible for company branding, including mascot creation, UI assets, graphic design, and illustrations.", "Guided and mentored team members, fostering collaboration and skill development."], "tags": ["SaaS", "Branding", "Illustration", "Mentorship"] }
         ],
         "videoCard": { "caption1": "THINH SUY - 50M views", "caption2": "Video Animation: Thalia Tran" }
-      }
+      },
+      "photoBanner": { "caption": "Làm MC tại sự kiện Giáng Sinh Gameloft 2022: SOUNDS OF JOY" }
     }
   }
 }

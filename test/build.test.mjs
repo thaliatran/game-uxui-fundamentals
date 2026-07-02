@@ -237,3 +237,9 @@ test('instructor experience renders all 7 entries and the video card', () => {
   assert.ok(vi.includes('THINH SUY - 50M views'), 'vi experience video card missing');
   assert.ok(en.includes('Founder, Creative Director'), 'en experience entries missing');
 });
+
+test('instructor photo banner renders caption', () => {
+  const { vi, en } = compileAndReadInstructor();
+  assert.ok(vi.includes('id="instructor-photo-banner"') && vi.includes('SOUNDS OF JOY'), 'vi photo banner missing content');
+  assert.ok(en.includes('Being an MC at Gameloft Christmas event 2022'), 'en photo banner missing caption');
+});

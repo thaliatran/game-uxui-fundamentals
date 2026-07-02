@@ -1573,3 +1573,26 @@ button {
   text-transform: uppercase;
   font-size: var(--fs-small);
 }
+
+/* -------------------------------------------------------------
+ * 16. INSTRUCTOR PHOTO BANNER
+ * ------------------------------------------------------------- */
+.instructor-photo-banner {
+  position: relative;
+}
+
+.instructor-photo-banner img {
+  width: 100%;
+  height: clamp(320px, 40vw, 705px);
+  object-fit: cover;
+}
+
+.instructor-photo-banner__caption {
+  position: absolute;
+  left: var(--gutter);
+  bottom: 1.5rem;
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 0.75rem;
+  color: #ffffff;
+}
