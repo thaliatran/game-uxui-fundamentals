@@ -16,7 +16,10 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Geist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Design Tokens (Vite will bundle/inline this) -->
+  <link rel="stylesheet" href="/src/tokens.css">
 
   <!-- Main Style (Vite will bundle/inline this) -->
   <link rel="stylesheet" href="/src/style.css">
@@ -57,13 +60,18 @@
 </head>
 <body>
   <!-- Header / Navigation -->
-  <%- include('sections/header.html') %>
+  <%- include('sections/navbar.html', { currentPage: 'home' }) %>
 
   <!-- Main Content Sections -->
   <main>
     <%- include('sections/hero.html') %>
-    <%- include('sections/features.html') %>
-    <%- include('sections/about.html') %>
+    <%- include('sections/who-is-this-for.html') %>
+    <%- include('sections/syllabus.html') %>
+    <%- include('sections/feedback.html') %>
+    <%- include('sections/certificate.html') %>
+    <%- include('sections/student-work.html') %>
+    <%- include('sections/enrollment.html') %>
+    <%- include('sections/faq.html') %>
     <%- include('sections/contact.html') %>
   </main>
 

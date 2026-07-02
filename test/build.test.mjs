@@ -21,6 +21,14 @@ function compileAndRead() {
   };
 }
 
+function compileAndReadInstructor() {
+  execSync('node compile.js', { cwd: root, stdio: 'pipe' });
+  return {
+    vi: readFileSync(join(root, 'instructor.html'), 'utf-8'),
+    en: readFileSync(join(root, 'en/instructor.html'), 'utf-8'),
+  };
+}
+
 test('both locales compile to HTML files', () => {
   const { vi, en } = compileAndRead();
   assert.ok(vi.includes('<!DOCTYPE html>'), 'vi index missing doctype');
@@ -67,6 +75,26 @@ test('tokens.css is imported before style.css', () => {
   const styleIdx = vi.indexOf('style.css');
   assert.ok(tokenIdx !== -1, 'tokens.css not linked');
   assert.ok(tokenIdx < styleIdx, 'tokens.css must be linked before style.css');
+});
+
+test('every Geist font-weight >=700 used in CSS is requested in the Google Fonts link', () => {
+  const { vi } = compileAndRead();
+  const fontsLinkMatch = vi.match(/https:\/\/fonts\.googleapis\.com\/css2\?[^"]*/);
+  assert.ok(fontsLinkMatch, 'Google Fonts link not found');
+  const geistParam = fontsLinkMatch[0].match(/family=Geist:wght@([\d;]+)/);
+  assert.ok(geistParam, 'Geist family param not found in fonts link');
+  const requestedWeights = new Set(geistParam[1].split(';').map(Number));
+
+  const css = readFileSync(join(root, 'src/style.css'), 'utf-8');
+  const usedWeights = new Set([...css.matchAll(/font-weight:\s*(\d+)/g)].map((m) => Number(m[1])));
+  // Headings use var(--font-display) (Lora) at weight 400 only, which Lora's
+  // range request already covers, so only weights >= 700 need this check —
+  // that's the range most likely to silently fall back to a lighter weight.
+  for (const w of usedWeights) {
+    if (w >= 700) {
+      assert.ok(requestedWeights.has(w), `font-weight ${w} used in style.css but not requested in Geist Google Fonts link`);
+    }
+  }
 });
 
 test('navbar renders nav links and CTA', () => {
@@ -171,4 +199,27 @@ test('vi and en locales have identical key shapes', () => {
   const keys = (o, p = '') => Object.entries(o).flatMap(([k, v]) =>
     v && typeof v === 'object' && !Array.isArray(v) ? keys(v, `${p}${k}.`) : [`${p}${k}`]);
   assert.deepEqual(keys(vi.t).sort(), keys(en.t).sort(), 'locale key shapes differ');
+});
+
+test('instructor page compiles to HTML files in both locales', () => {
+  const { vi, en } = compileAndReadInstructor();
+  assert.ok(vi.includes('<!DOCTYPE html>'), 'vi instructor page missing doctype');
+  assert.ok(en.includes('<!DOCTYPE html>'), 'en instructor page missing doctype');
+});
+
+test('instructor page reuses enrollment, contact and footer sections', () => {
+  const { vi, en } = compileAndReadInstructor();
+  for (const html of [vi, en]) {
+    assert.ok(html.includes('id="enrollment"'), 'instructor page missing #enrollment');
+    assert.ok(html.includes('id="contact"'), 'instructor page missing #contact');
+    assert.ok(html.includes('id="site-footer"'), 'instructor page missing #site-footer');
+  }
+});
+
+test('navbar renders the instructor nav link on both pages', () => {
+  const { vi: homeVi } = compileAndRead();
+  const { vi: instructorVi, en: instructorEn } = compileAndReadInstructor();
+  assert.ok(homeVi.includes('Về Giảng Viên'), 'home page navbar missing instructor link');
+  assert.ok(instructorVi.includes('Về Giảng Viên') && instructorVi.includes('navbar__link--active'), 'vi instructor page navbar missing active state');
+  assert.ok(instructorEn.includes('About The Instructor'), 'en instructor page navbar missing instructor link');
 });

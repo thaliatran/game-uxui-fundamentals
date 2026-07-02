@@ -5,6 +5,12 @@
     "keywords": "game ui, game ux, game interface design, game ui course, gamegabyte, figma game design",
     "alternateUrl": "/"
   },
+  "seoInstructor": {
+    "title": "Course Instructor — Thalia Thao Tran | Gamegabyte",
+    "description": "Meet Thalia Thao Tran — instructor of the Game UXUI Fundamentals course, a Sr. Game UI/UX Designer with 6+ years across Gameloft, Seedworld Studio, and Founder of Gamegabyte Studio.",
+    "keywords": "game ui instructor, thalia thao tran, gamegabyte, game ui ux designer",
+    "alternateUrl": "/instructor.html"
+  },
   "t": {
     "nav": {
       "logoText": "GAMEGABYTE",
@@ -12,6 +18,7 @@
       "courses": "Courses",
       "caseStudies": "Case Studies",
       "contact": "Contact",
+      "instructor": "About The Instructor",
       "cta": "ENROLL NOW",
       "langSwitchText": "Tiếng Việt",
       "langSwitchCode": "vi"

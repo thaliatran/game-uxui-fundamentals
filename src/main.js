@@ -12,19 +12,20 @@ document.addEventListener('DOMContentLoaded', () => {
       const targetLang = langSwitcher.getAttribute('data-target-lang');
       localStorage.setItem('gamegabyte-lang', targetLang);
 
+      const pageFile = window.location.pathname.includes('instructor') ? 'instructor.html' : 'index.html';
       const isLocalFile = window.location.protocol === 'file:';
       if (isLocalFile) {
         if (targetLang === 'en') {
-          window.location.href = 'en/index.html';
+          window.location.href = `en/${pageFile}`;
         } else {
-          window.location.href = '../index.html';
+          window.location.href = `../${pageFile}`;
         }
       } else {
         const isDev = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
         if (targetLang === 'en') {
-          window.location.href = isDev ? '/en/index.html' : '/en/';
+          window.location.href = pageFile === 'index.html' ? (isDev ? '/en/index.html' : '/en/') : `/en/${pageFile}`;
         } else {
-          window.location.href = '/';
+          window.location.href = pageFile === 'index.html' ? '/' : `/${pageFile}`;
         }
       }
     });
@@ -124,6 +125,26 @@ document.addEventListener('DOMContentLoaded', () => {
           submitButton.textContent = originalButtonText;
         }
       }
+    });
+  }
+
+  // 6. Scroll reveal animation — sections rise up into view
+  const revealTargets = document.querySelectorAll('main > section, #site-footer');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (revealTargets.length && !prefersReducedMotion) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2, rootMargin: '0px 0px -20% 0px' });
+
+    revealTargets.forEach((target) => {
+      target.classList.add('reveal');
+      revealObserver.observe(target);
     });
   }
 });

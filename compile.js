@@ -16,7 +16,12 @@ if (!fs.existsSync(outputDirEn)) {
   fs.mkdirSync(outputDirEn, { recursive: true });
 }
 
-function compileTemplate(locale) {
+const PAGES = [
+  { template: 'index.html', output: 'index.html', seoKey: 'seo' },
+  { template: 'instructor.html', output: 'instructor.html', seoKey: 'seoInstructor' },
+];
+
+function compilePage(locale, page) {
   const localePath = path.join(localesDir, `${locale}.json`);
   if (!fs.existsSync(localePath)) {
     console.error(`Locale file not found: ${localePath}`);
@@ -24,27 +29,26 @@ function compileTemplate(locale) {
   }
 
   const localeData = JSON.parse(fs.readFileSync(localePath, 'utf-8'));
-  const templatePath = path.join(templatesDir, 'index.html');
+  const templatePath = path.join(templatesDir, page.template);
 
   if (!fs.existsSync(templatePath)) {
     console.error(`Template not found: ${templatePath}`);
     return;
   }
 
-  // Render the template passing translations (t), SEO variables, and current locale
   ejs.renderFile(templatePath, {
     t: localeData.t,
-    seo: localeData.seo,
-    currentLocale: locale
+    seo: localeData[page.seoKey],
+    currentLocale: locale,
   }, {}, (err, str) => {
     if (err) {
-      console.error(`Error rendering ${locale}:`, err);
+      console.error(`Error rendering ${locale}/${page.output}:`, err);
       process.exit(1);
     }
 
-    const outputPath = locale === 'vi' 
-      ? path.join(outputDirVi, 'index.html') 
-      : path.join(outputDirEn, 'index.html');
+    const outputPath = locale === 'vi'
+      ? path.join(outputDirVi, page.output)
+      : path.join(outputDirEn, page.output);
 
     fs.writeFileSync(outputPath, str, 'utf-8');
     console.log(`Successfully compiled: ${outputPath}`);
@@ -52,5 +56,8 @@ function compileTemplate(locale) {
 }
 
 console.log('Compiling templates...');
-compileTemplate('vi');
-compileTemplate('en');
+for (const locale of ['vi', 'en']) {
+  for (const page of PAGES) {
+    compilePage(locale, page);
+  }
+}

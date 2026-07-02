@@ -40,6 +40,34 @@ try {
     },
   });
 
+  // 4. Build Vietnamese Instructor Page (dist/instructor.html)
+  console.log('\n--- Step 4: Building Vietnamese Instructor Page (dist/instructor.html) ---');
+  await build({
+    configFile: false,
+    plugins: [viteSingleFile()],
+    build: {
+      outDir: 'dist',
+      emptyOutDir: false,
+      rollupOptions: {
+        input: resolve(__dirname, 'instructor.html'),
+      },
+    },
+  });
+
+  // 5. Build English Instructor Page (dist/en/instructor.html)
+  console.log('\n--- Step 5: Building English Instructor Page (dist/en/instructor.html) ---');
+  await build({
+    configFile: false,
+    plugins: [viteSingleFile()],
+    build: {
+      outDir: 'dist',
+      emptyOutDir: false,
+      rollupOptions: {
+        input: resolve(__dirname, 'en/instructor.html'),
+      },
+    },
+  });
+
   console.log('\n--- Build Completed Successfully! Output in dist/ ---');
 } catch (error) {
   console.error('\nBuild failed with error:', error);
