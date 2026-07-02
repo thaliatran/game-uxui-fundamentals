@@ -1,0 +1,21 @@
+<section class="certificate" id="instructor-community">
+  <div class="container certificate__content">
+    <div class="certificate__left">
+      <p class="certificate__kicker"><%= t.instructor.community.kicker %></p>
+      <h2 class="certificate__heading"><%= t.instructor.community.heading %></h2>
+      <p class="certificate__body"><%= t.instructor.community.body %></p>
+      <ul class="certificate__checklist">
+        <% t.instructor.community.checklist.forEach(function(item) { %>
+          <li class="certificate__check-item">
+            <span class="certificate__check-icon">✓</span>
+            <span><%= item %></span>
+          </li>
+        <% }); %>
+      </ul>
+      <a href="#" class="certificate__cta"><%= t.instructor.community.cta %></a>
+    </div>
+    <div class="certificate__right">
+      <img src="/src/assets/instructor/community-banner.png" alt="<%= t.instructor.community.heading %>" width="1166" height="512">
+    </div>
+  </div>
+</section>

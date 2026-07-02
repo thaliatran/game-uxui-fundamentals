@@ -257,3 +257,9 @@ test('instructor talks renders all 3 speaking engagements', () => {
   assert.ok(vi.includes('Howard Le Talkshow') && vi.includes('Real to Realm Workshop') && vi.includes('Figma Slides, Draw, Site'), 'vi talk entries missing');
   assert.ok(en.includes('Speaker'), 'en talks heading missing');
 });
+
+test('instructor community section renders', () => {
+  const { vi, en } = compileAndReadInstructor();
+  assert.ok(vi.includes('id="instructor-community"') && vi.includes('Xây Dựng Cộng đồng Game UIUX Vietnam') && vi.includes('500+ thành viên'), 'vi community section missing content');
+  assert.ok(en.includes('Building Vietnam&#39;s Game UI/UX Community') && en.includes('500+ active members'), 'en community section missing content');
+});

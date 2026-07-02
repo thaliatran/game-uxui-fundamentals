@@ -232,6 +232,13 @@
           { "title": "Real to Realm Workshop", "meta": "University of Science, Vietnam National University Ho Chi Minh City • 28/12/2025", "body": "A hands-on workshop introducing game UI/UX fundamentals and guiding students from traditional design thinking to immersive, interactive game experiences.", "tags": ["Workshop", "Game UI/UX", "Education", "Hands-on"] },
           { "title": "Creativity with Figma Slides, Draw, Site & Buzz", "meta": "Friend of Figma HCM • 28/6/2025", "body": "A practical talk on applying Figma Draw to Game UI design, showcasing real-world workflows for building immersive player interfaces.", "tags": ["Virtual Event", "Figma", "Game UI/UX", "Workflow"] }
         ]
+      },
+      "community": {
+        "kicker": "#Cộng Đồng Game UIUX Việt Nam",
+        "heading": "Xây Dựng Cộng đồng Game UIUX Vietnam",
+        "body": "Một tổ chức phi lợi nhuận hướng đến trao quyền cho thế hệ nhà thiết kế game tiếp theo thông qua việc chia sẻ tài nguyên và mentorship.",
+        "checklist": ["Thành lập ngày 2/10/2025", "Người sáng lập & Quản trị viên: Thalia Tran", "500+ thành viên hoạt động trong 2 tháng"],
+        "cta": "Tham gia cộng đồng Game UIUX Việt Nam →"
       }
     }
   }
