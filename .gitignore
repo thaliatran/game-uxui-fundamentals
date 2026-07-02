@@ -3,7 +3,9 @@ node_modules/
 
 # Generated EJS build entry points (source is in templates/)
 /index.html
+/instructor.html
 /en/index.html
+/en/instructor.html
 /en/
 
 # Build outputs
