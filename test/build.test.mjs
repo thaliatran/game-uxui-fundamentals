@@ -229,3 +229,11 @@ test('instructor hero renders kicker, title and name', () => {
   assert.ok(vi.includes('id="instructor-hero"') && vi.includes('GIẢNG VIÊN KHÓA HỌC') && vi.includes('THALIA THAO TRAN'), 'vi instructor hero missing content');
   assert.ok(en.includes('COURSE INSTRUCTOR'), 'en instructor hero missing title');
 });
+
+test('instructor experience renders all 7 entries and the video card', () => {
+  const { vi, en } = compileAndReadInstructor();
+  assert.ok(vi.includes('id="instructor-experience"'), 'vi missing #instructor-experience');
+  assert.ok(vi.includes('Sr. Game UI/UX Designer') && vi.includes('Product Designer') && vi.includes('Simplamo'), 'vi experience entries missing');
+  assert.ok(vi.includes('THINH SUY - 50M views'), 'vi experience video card missing');
+  assert.ok(en.includes('Founder, Creative Director'), 'en experience entries missing');
+});

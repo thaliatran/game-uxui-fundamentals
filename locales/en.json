@@ -187,6 +187,21 @@
         "kicker": "Online course, batch #03",
         "title": "COURSE INSTRUCTOR",
         "name": "THALIA THAO TRAN"
+      },
+      "experience": {
+        "kicker": "#Work experience",
+        "heading": "Experience & Expertise",
+        "behanceCta": "View My Works On Behance",
+        "entries": [
+          { "n": "01", "title": "Sr. Game UI/UX Designer", "meta": "Eighth Era Studios • 1/2025 - Now • The United States", "bullets": ["Create wireframes, prototypes, and high-fidelity mockups to visualize design concepts and iterate based on feedback.", "Develop and maintain design systems that ensure consistency across all game interfaces and visual elements.", "Collaborate with multidisciplinary teams including developers, artists, and product managers to ensure cohesive game design."], "tags": ["Figma", "UI Design", "Game UI/UX", "Prototyping"] },
+          { "n": "02", "title": "Founder, Creative Director", "meta": "Gamegabyte Studio • July 2025 - Now • Vietnam", "bullets": ["Building Gamegabyte from the ground up - a studio dedicated to crafting fun, accessible, and beautiful browser game experiences.", "Direct all aspects of creative vision, brand identity, and production pipeline.", "Oversee end-to-end production - from concept, design, and development to marketing launch."], "tags": ["Creative Direction", "Game Design", "Branding", "Studio Management"] },
+          { "n": "03", "title": "Sr. Game UI/UX Designer", "meta": "Seedworld Studio • April 2024 - Now • Singapore", "bullets": ["Fully responsible for Game Interface and Interactive Experience design for Seedworld, an AAA title integrating Web2 and Web3 technologies.", "Established a scalable in-game UI design system supporting gameplay features, HUD elements, menus, overlays, and future expansion.", "Collaborated closely with the Art Director, Game Designers, and Game Engineers to make strategic decisions improving usability, clarity, and player immersion."], "tags": ["AAA", "Web2/3", "Figma", "Unreal Engine", "Miro", "Slack", "Confluence", "Jira"] },
+          { "n": "04", "title": "Lead UI/UX Creative Design", "meta": "Gameloft • March 2024 - July 2024 • Vietnam", "bullets": ["Owned UI/UX design for game-supporting platforms and internal tools, collaborating closely with engineers and product teams.", "Communicated with clients/stakeholders to ensure the designs meet expectations and align with project goals.", "Collaborated with cross-functional teams to deliver game-supporting interfaces aligned with production and performance constraints."], "tags": ["Figma", "Adobe", "Jira", "Confluence", "Miro"] },
+          { "n": "05", "title": "Sr. UI/UX Creative Designer", "meta": "Gameloft • November 2021 - March 2024 • Vietnam", "bullets": ["Crafting user-focused interfaces for Gameloft's gaming website, Gameloft Branding and other internal tools.", "Handled the entire UX flow from wireframing to high fidelity mockups leading to a more streamlined process for the design team.", "Working closely with cross-functional teams to ensure our designs are visually engaging and intuitive."], "tags": ["Figma", "Adobe", "Jira", "Confluence", "Miro"] },
+          { "n": "06", "title": "Product Manager", "meta": "Tungtung JSC • January 2021 - December 2021 • Vietnam", "bullets": ["Monitored product progress and ensured smooth delivery within the Agile framework.", "Acted as Scrum Master, facilitating sprint planning, stand-ups, and retrospectives to drive team efficiency.", "Met with clients and delivered project pitches, ensuring alignment with business goals and user needs."], "tags": ["Agile", "Scrum", "Stakeholder", "Jira", "Confluence"] },
+          { "n": "07", "title": "Product Designer", "meta": "Simplamo • January 2018 - November 2021 • Vietnam", "bullets": ["Took full responsibility for designing the user interface and user experience of mobile and web applications, with a focus on Software-as-a-Service (SaaS) products.", "Fully responsible for company branding, including mascot creation, UI assets, graphic design, and illustrations.", "Guided and mentored team members, fostering collaboration and skill development."], "tags": ["SaaS", "Branding", "Illustration", "Mentorship"] }
+        ],
+        "videoCard": { "caption1": "THINH SUY - 50M views", "caption2": "Video Animation: Thalia Tran" }
       }
     }
   }

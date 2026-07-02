@@ -1,0 +1,38 @@
+<section class="instructor-experience" id="instructor-experience">
+  <div class="container">
+    <div class="instructor-experience__header">
+      <p class="instructor-experience__kicker"><%= t.instructor.experience.kicker %></p>
+      <h2 class="instructor-experience__heading"><%= t.instructor.experience.heading %></h2>
+    </div>
+
+    <div class="instructor-experience__grid">
+      <% t.instructor.experience.entries.forEach(function(entry) { %>
+        <div class="instructor-experience__entry">
+          <p class="instructor-experience__n"><%= entry.n %></p>
+          <p class="instructor-experience__role"><%= entry.title %></p>
+          <p class="instructor-experience__meta"><%= entry.meta %></p>
+          <ul class="instructor-experience__bullets">
+            <% entry.bullets.forEach(function(bullet) { %>
+              <li><%= bullet %></li>
+            <% }); %>
+          </ul>
+          <div class="instructor-experience__tags">
+            <% entry.tags.forEach(function(tag) { %>
+              <span class="instructor-experience__tag"><%= tag %></span>
+            <% }); %>
+          </div>
+        </div>
+      <% }); %>
+
+      <div class="instructor-experience__video-card">
+        <img src="/src/assets/instructor/video-thumbnail.png" alt="<%= t.instructor.experience.videoCard.caption1 %>" width="260" height="260">
+        <p><%= t.instructor.experience.videoCard.caption1 %></p>
+        <p><%= t.instructor.experience.videoCard.caption2 %></p>
+      </div>
+    </div>
+
+    <div class="instructor-experience__cta-wrap">
+      <a href="#" class="instructor-experience__cta"><%= t.instructor.experience.behanceCta %></a>
+    </div>
+  </div>
+</section>
