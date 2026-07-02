@@ -181,6 +181,13 @@
       "wordmark": "GAMEGABYTE",
       "legal": "© 2024 GAMEGABYTE DESIGN PLATFORM. ALL RIGHTS RESERVED.",
       "socials": ["INSTAGRAM", "TWITTER", "LINKEDIN"]
+    },
+    "instructor": {
+      "hero": {
+        "kicker": "Online course, batch #03",
+        "title": "COURSE INSTRUCTOR",
+        "name": "THALIA THAO TRAN"
+      }
     }
   }
 }

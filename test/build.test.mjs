@@ -223,3 +223,9 @@ test('navbar renders the instructor nav link on both pages', () => {
   assert.ok(instructorVi.includes('Về Giảng Viên') && instructorVi.includes('navbar__link--active'), 'vi instructor page navbar missing active state');
   assert.ok(instructorEn.includes('About The Instructor'), 'en instructor page navbar missing instructor link');
 });
+
+test('instructor hero renders kicker, title and name', () => {
+  const { vi, en } = compileAndReadInstructor();
+  assert.ok(vi.includes('id="instructor-hero"') && vi.includes('GIẢNG VIÊN KHÓA HỌC') && vi.includes('THALIA THAO TRAN'), 'vi instructor hero missing content');
+  assert.ok(en.includes('COURSE INSTRUCTOR'), 'en instructor hero missing title');
+});

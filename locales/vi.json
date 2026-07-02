@@ -181,6 +181,13 @@
       "wordmark": "GAMEGABYTE",
       "legal": "© 2024 NỀN TẢNG THIẾT KẾ GAMEGABYTE. BẢO LƯU MỌI QUYỀN.",
       "socials": ["INSTAGRAM", "TWITTER", "LINKEDIN"]
+    },
+    "instructor": {
+      "hero": {
+        "kicker": "Online course khóa #03",
+        "title": "GIẢNG VIÊN KHÓA HỌC",
+        "name": "THALIA THAO TRAN"
+      }
     }
   }
 }
