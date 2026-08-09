@@ -32,6 +32,6 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: 'gamegabyte-course-0926'
+          projectName: 'game-uxui-fundamentals'
           directory: 'out'
           gitBranch: 'main'

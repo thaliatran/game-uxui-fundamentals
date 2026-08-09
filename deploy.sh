@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-PROJECT_NAME="gamegabyte-course-0926"
+PROJECT_NAME="game-uxui-fundamentals"
 
 echo "--- Building site ---"
 npm run build
