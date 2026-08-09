@@ -12,5 +12,5 @@ if ! npx wrangler pages project list 2>/dev/null | grep -q "${PROJECT_NAME}"; th
   npx wrangler pages project create "${PROJECT_NAME}" --production-branch=main
 fi
 
-echo "--- Deploying dist/ to Cloudflare Pages (${PROJECT_NAME}) ---"
-npx wrangler pages deploy dist --project-name="${PROJECT_NAME}" --branch=main
+echo "--- Deploying out/ to Cloudflare Pages (${PROJECT_NAME}) ---"
+npx wrangler pages deploy out --project-name="${PROJECT_NAME}" --branch=main

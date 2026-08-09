@@ -13,40 +13,40 @@ try {
   execSync('node compile.js', { stdio: 'inherit' });
 
   // 2. Build Vietnamese (root index.html)
-  console.log('\n--- Step 2: Building Vietnamese (dist/index.html) ---');
+  console.log('\n--- Step 2: Building Vietnamese (out/index.html) ---');
   await build({
     configFile: false,
     plugins: [viteSingleFile()],
     build: {
-      outDir: 'dist',
-      emptyOutDir: true, // Clean the dist folder
+      outDir: 'out',
+      emptyOutDir: true, // Clean the out folder
       rollupOptions: {
         input: resolve(__dirname, 'index.html'),
       },
     },
   });
 
-  // 3. Build English (dist/en/index.html)
-  console.log('\n--- Step 3: Building English (dist/en/index.html) ---');
+  // 3. Build English (out/en/index.html)
+  console.log('\n--- Step 3: Building English (out/en/index.html) ---');
   await build({
     configFile: false,
     plugins: [viteSingleFile()],
     build: {
-      outDir: 'dist',
-      emptyOutDir: false, // DO NOT clean the dist folder so we keep the Vietnamese build
+      outDir: 'out',
+      emptyOutDir: false, // DO NOT clean the out folder so we keep the Vietnamese build
       rollupOptions: {
         input: resolve(__dirname, 'en/index.html'),
       },
     },
   });
 
-  // 4. Build Vietnamese Instructor Page (dist/instructor.html)
-  console.log('\n--- Step 4: Building Vietnamese Instructor Page (dist/instructor.html) ---');
+  // 4. Build Vietnamese Instructor Page (out/instructor.html)
+  console.log('\n--- Step 4: Building Vietnamese Instructor Page (out/instructor.html) ---');
   await build({
     configFile: false,
     plugins: [viteSingleFile()],
     build: {
-      outDir: 'dist',
+      outDir: 'out',
       emptyOutDir: false,
       rollupOptions: {
         input: resolve(__dirname, 'instructor.html'),
@@ -54,13 +54,13 @@ try {
     },
   });
 
-  // 5. Build English Instructor Page (dist/en/instructor.html)
-  console.log('\n--- Step 5: Building English Instructor Page (dist/en/instructor.html) ---');
+  // 5. Build English Instructor Page (out/en/instructor.html)
+  console.log('\n--- Step 5: Building English Instructor Page (out/en/instructor.html) ---');
   await build({
     configFile: false,
     plugins: [viteSingleFile()],
     build: {
-      outDir: 'dist',
+      outDir: 'out',
       emptyOutDir: false,
       rollupOptions: {
         input: resolve(__dirname, 'en/instructor.html'),
@@ -68,7 +68,7 @@ try {
     },
   });
 
-  console.log('\n--- Build Completed Successfully! Output in dist/ ---');
+  console.log('\n--- Build Completed Successfully! Output in out/ ---');
 } catch (error) {
   console.error('\nBuild failed with error:', error);
   process.exit(1);
