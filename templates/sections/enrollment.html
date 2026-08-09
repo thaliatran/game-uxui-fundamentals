@@ -1,0 +1,32 @@
+<section class="enrollment" id="enrollment">
+  <div class="container">
+    <h2 class="enrollment__heading"><%= t.enrollment.heading %></h2>
+
+    <div class="enrollment__cards">
+      <% t.enrollment.cards.forEach(function(card) { %>
+        <div class="enrollment__card">
+          <p class="enrollment__card-n"><%= card.n %></p>
+          <p class="enrollment__card-title"><%= card.title %></p>
+          <p class="enrollment__card-body"><%= card.body %></p>
+        </div>
+      <% }); %>
+    </div>
+
+    <div class="enrollment__checklist">
+      <% t.enrollment.checklist.forEach(function(item) { %>
+        <div class="enrollment__check-item">
+          <span class="enrollment__check-icon">✓</span>
+          <span><%= item %></span>
+        </div>
+      <% }); %>
+    </div>
+
+    <div class="enrollment__price-bar">
+      <div class="enrollment__price-info">
+        <p class="enrollment__price"><%= t.enrollment.priceLabel %><strong><%= t.enrollment.price %></strong></p>
+        <p class="enrollment__discount"><%= t.enrollment.discount %></p>
+      </div>
+      <a href="#contact" class="enrollment__cta"><%= t.enrollment.cta %></a>
+    </div>
+  </div>
+</section>

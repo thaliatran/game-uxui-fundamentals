@@ -1,0 +1,22 @@
+<section class="faq" id="faq">
+  <div class="container faq__content">
+    <div class="faq__left">
+      <p class="faq__kicker"><%= t.faq.kicker %></p>
+      <h2 class="faq__heading"><%= t.faq.heading %></h2>
+      <p class="faq__subtitle"><%= t.faq.subtitle %></p>
+      <a href="#contact" class="faq__contact-link">
+        <%= t.faq.contactLink %>
+        <span>→</span>
+      </a>
+    </div>
+
+    <div class="faq__list">
+      <% t.faq.items.forEach(function(item) { %>
+        <details class="faq__item">
+          <summary class="faq__question"><%= item.q %></summary>
+          <p class="faq__answer"><%= item.a %></p>
+        </details>
+      <% }); %>
+    </div>
+  </div>
+</section>

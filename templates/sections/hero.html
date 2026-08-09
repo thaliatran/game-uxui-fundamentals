@@ -1,37 +1,40 @@
-<section class="hero-section" id="hero">
-  <div class="hero-glow hero-glow-1"></div>
-  <div class="hero-glow hero-glow-2"></div>
-  
-  <div class="container hero-container">
-    <div class="hero-content">
-      <div class="hero-badge animate-fade-in">
-        <%= t.hero.badge %>
-      </div>
-      
-      <h1 class="hero-title animate-slide-up">
-        <span class="highlight"><%= t.hero.titleHighlight %></span> <br>
-        <%= t.hero.titleTail %>
-      </h1>
-      
-      <p class="hero-subtitle animate-slide-up-delayed">
-        <%= t.hero.subtitle %>
-      </p>
-      
-      <div class="hero-actions animate-fade-in-delayed">
-        <a href="#contact" class="btn btn-primary"><%= t.hero.ctaPrimary %></a>
-        <a href="#services" class="btn btn-secondary"><%= t.hero.ctaSecondary %></a>
-      </div>
-    </div>
-    
-    <div class="hero-stats animate-fade-in-delayed">
-      <div class="stats-grid">
-        <% t.hero.stats.forEach(function(stat) { %>
-          <div class="stat-card">
-            <h3 class="stat-value"><%= stat.value %></h3>
-            <p class="stat-label"><%= stat.label %></p>
-          </div>
-        <% }); %>
-      </div>
-    </div>
+<section class="hero" id="hero">
+  <div class="hero__bg" style="background-image: url('/src/assets/hero-bg.jpg');"></div>
+  <div class="hero__overlay"></div>
+
+  <div class="hero__grid" aria-hidden="true">
+    <span class="hero__grid-line hero__grid-line--v" style="left: 12.5%;"></span>
+    <span class="hero__grid-line hero__grid-line--v" style="left: 80.3125%;"></span>
+    <span class="hero__grid-line hero__grid-line--v" style="left: 87.4479%;"></span>
+    <span class="hero__grid-line hero__grid-line--h" style="top: 61.4815%;"></span>
+    <span class="hero__grid-line hero__grid-line--h" style="top: 83.7963%;"></span>
+    <span class="hero__grid-dot" style="left: 12.5%; top: 61.4352%;"></span>
+    <span class="hero__grid-dot" style="left: 80.2604%; top: 61.4352%;"></span>
+    <span class="hero__grid-dot" style="left: 87.3958%; top: 61.4352%;"></span>
+    <span class="hero__grid-dot" style="left: 12.5%; top: 83.75%;"></span>
+    <span class="hero__grid-dot" style="left: 80.2604%; top: 83.75%;"></span>
+    <span class="hero__grid-dot" style="left: 87.3958%; top: 83.75%;"></span>
+  </div>
+
+  <img src="/src/assets/hero-badge.png" alt="Game UXUI Fundamentals" class="hero__badge" width="184" height="184">
+
+  <div class="hero__content">
+    <p class="hero__kicker"><%= t.hero.kicker %></p>
+
+    <h1 class="hero__title">
+      <%= t.hero.title %><br>
+      <%= t.hero.titleAccent %>
+    </h1>
+
+    <ul class="hero__bullets">
+      <% t.hero.bullets.forEach(function(bullet) { %>
+        <li class="hero__bullet">
+          <span class="hero__bullet-check">✓</span>
+          <span><%= bullet %></span>
+        </li>
+      <% }); %>
+    </ul>
+
+    <a href="#enrollment" class="hero__cta"><%= t.hero.cta %></a>
   </div>
 </section>

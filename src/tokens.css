@@ -1,0 +1,53 @@
+:root {
+  /* colors — confirmed via get_design_context on 601:262, 601:376, 601:407, 601:584 */
+  --color-bg: #0d0d0d;             /* dark surfaces (hero, cards, feedback ornaments) */
+  --color-bg-alt: #f5f3ee;         /* off-white section background */
+  --color-surface: #ffffff;
+  --color-text: #0d0d0d;           /* headings on light background */
+  --color-text-on-dark: #ffffff;   /* headings on dark background */
+  --color-text-muted: rgba(0, 0, 0, 0.5);       /* body copy on light background */
+  --color-text-muted-on-dark: rgba(255, 255, 255, 0.7); /* body copy on dark background */
+  --color-text-faint: #888888;     /* hairline captions (e.g. reassurance strip) */
+  --color-accent: #b6e802;         /* lime — primary CTA / highlight */
+  --color-accent-2: #601feb;       /* purple — secondary accent / tags */
+  --color-accent-2-soft: rgba(96, 31, 235, 0.1);
+  --color-border: rgba(0, 0, 0, 0.08);
+  --color-border-on-dark: rgba(255, 255, 255, 0.12);
+
+  /* typography */
+  --font-display: 'Lora', Georgia, serif;
+  --font-body: 'Geist', system-ui, -apple-system, sans-serif;
+  --fs-hero: clamp(2.25rem, 4.4vw, 3.75rem);
+  --fs-h2: clamp(2rem, 3.4vw, 3.25rem);
+  --fs-h3: 1.75rem;
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-micro: 0.75rem;
+
+  /* layout */
+  --container: 1440px;
+  /* Gutter steps per breakpoint (industry-standard pattern, e.g. Bootstrap/
+     Tailwind container padding) instead of continuous vw scaling — a fluid
+     vw value undershoots at common laptop widths (1280–1600px) since it
+     linearly interpolates toward the 240px value that only applies at the
+     exact 1920px Figma canvas width. */
+  --gutter: 1.25rem; /* 20px — mobile default */
+  --space-section: clamp(3.5rem, 7vw, 5.5rem);
+  --radius: 4px;
+}
+
+@media (min-width: 640px) {
+  :root { --gutter: 2rem; }    /* 32px */
+}
+
+@media (min-width: 1024px) {
+  :root { --gutter: 3rem; }    /* 48px */
+}
+
+@media (min-width: 1440px) {
+  :root { --gutter: 5rem; }    /* 80px */
+}
+
+@media (min-width: 1920px) {
+  :root { --gutter: 15rem; }   /* 240px — matches Figma's 1920px canvas exactly */
+}

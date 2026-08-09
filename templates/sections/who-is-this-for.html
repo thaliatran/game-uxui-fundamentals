@@ -1,0 +1,29 @@
+<section class="who-is-this-for" id="who-is-this-for">
+  <div class="container who-is-this-for__content">
+    <div class="who-is-this-for__left">
+      <p class="who-is-this-for__kicker"><%= t.whoIsThisFor.kicker %></p>
+      <h2 class="who-is-this-for__heading">
+        <%= t.whoIsThisFor.headingPrefix %><span class="who-is-this-for__underline"><%= t.whoIsThisFor.headingUnderline %></span>.
+      </h2>
+      <p class="who-is-this-for__subtitle"><%= t.whoIsThisFor.subtitle %></p>
+      <div class="who-is-this-for__tool-badge">
+        <span class="who-is-this-for__dot"></span>
+        <span><%= t.whoIsThisFor.toolBadge %></span>
+      </div>
+    </div>
+
+    <div class="who-is-this-for__cards">
+      <% t.whoIsThisFor.cards.forEach(function(card) { %>
+        <div class="who-is-this-for__card">
+          <p class="who-is-this-for__card-n"><%= card.n %></p>
+          <p class="who-is-this-for__card-title"><%= card.title %></p>
+          <p class="who-is-this-for__card-body"><%= card.body %></p>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+
+  <div class="who-is-this-for__reassurance">
+    <p><%= t.whoIsThisFor.reassurance %></p>
+  </div>
+</section>

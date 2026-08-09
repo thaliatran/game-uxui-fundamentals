@@ -1,20 +1,25 @@
-<footer class="main-footer">
-  <div class="container footer-container">
-    <div class="footer-brand animate-on-scroll">
-      <a href="#" class="logo">
-        <span class="logo-icon">🎮</span>
-        <span class="logo-text"><%= t.nav.logoText %></span>
-      </a>
-      <p class="footer-desc"><%= t.footer.text %></p>
-    </div>
-    
-    <div class="footer-bottom">
-      <p class="copyright"><%= t.footer.copyright %></p>
-      <div class="footer-links">
-        <a href="#"><%= t.footer.privacy %></a>
-        <span class="divider">•</span>
-        <a href="#"><%= t.footer.terms %></a>
+<footer id="site-footer">
+  <div class="container footer__columns">
+    <% t.footer.columns.forEach(function(col) { %>
+      <div class="footer__column">
+        <p class="footer__column-title"><%= col.title %></p>
+        <div class="footer__links">
+          <% col.links.forEach(function(link) { %>
+            <a href="#" class="footer__link"><%= link %></a>
+          <% }); %>
+        </div>
       </div>
+    <% }); %>
+  </div>
+
+  <p class="footer__wordmark"><%= t.footer.wordmark %></p>
+
+  <div class="container footer__bottom">
+    <p class="footer__legal"><%= t.footer.legal %></p>
+    <div class="footer__socials">
+      <% t.footer.socials.forEach(function(s) { %>
+        <a href="#" class="footer__social"><%= s %></a>
+      <% }); %>
     </div>
   </div>
 </footer>

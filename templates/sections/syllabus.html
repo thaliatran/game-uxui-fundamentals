@@ -1,0 +1,27 @@
+<section class="syllabus" id="syllabus">
+  <div class="container">
+    <div class="syllabus__header">
+      <p class="syllabus__kicker"><%= t.syllabus.kicker %></p>
+      <h2 class="syllabus__heading"><%= t.syllabus.heading %></h2>
+      <p class="syllabus__sub syllabus__sub--accent"><%= t.syllabus.sub1 %></p>
+      <p class="syllabus__sub"><%= t.syllabus.sub2 %></p>
+    </div>
+
+    <div class="syllabus__grid">
+      <% t.syllabus.modules.forEach(function(m) { %>
+        <div class="syllabus__module">
+          <p class="syllabus__module-n"><%= m.n %></p>
+          <div class="syllabus__module-text">
+            <p class="syllabus__module-title"><%= m.title %></p>
+            <p class="syllabus__module-body"><%= m.body %></p>
+          </div>
+          <div class="syllabus__module-tags">
+            <% m.tags.forEach(function(tag) { %>
+              <span class="syllabus__tag"><%= tag %></span>
+            <% }); %>
+          </div>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,29 @@
+<section class="feedback" id="feedback">
+  <div class="feedback__ornament feedback__ornament--tl"></div>
+  <div class="feedback__ornament feedback__ornament--tr"></div>
+  <div class="feedback__ornament feedback__ornament--bl"></div>
+  <div class="feedback__ornament feedback__ornament--br"></div>
+
+  <div class="container feedback__content">
+    <div class="feedback__left">
+      <span class="feedback__label"><%= t.feedback.kicker %></span>
+      <h2 class="feedback__heading"><%= t.feedback.heading %></h2>
+      <p class="feedback__body"><%= t.feedback.body %></p>
+
+      <div class="feedback__features">
+        <% t.feedback.features.forEach(function(f) { %>
+          <span class="feedback__feature"><%= f %></span>
+        <% }); %>
+      </div>
+
+      <div class="feedback__stat">
+        <p class="feedback__stat-value"><%= t.feedback.statValue %></p>
+        <p class="feedback__stat-caption"><%= t.feedback.statCaption %></p>
+      </div>
+    </div>
+
+    <div class="feedback__right">
+      <img src="/src/assets/feedback-call.jpg" alt="1:1 mentor feedback call" width="807" height="454">
+    </div>
+  </div>
+</section>

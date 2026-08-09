@@ -39,12 +39,14 @@ Each section task follows the same loop. This is NOT a placeholder — it is the
 ## File Structure
 
 **Create:**
+
 - `src/tokens.css` — design tokens (colors, typography scale, spacing, radius) as CSS custom properties.
 - `src/assets/` — images, logos, SVG icons downloaded from Figma.
 - `test/build.test.mjs` — `node:test` assertions that both locales compile and contain every section id with no `undefined` leaks.
 - `templates/sections/navbar.html`, `hero.html` (rewrite), `who-is-this-for.html`, `syllabus.html`, `feedback.html`, `certificate.html`, `student-work.html`, `enrollment.html`, `faq.html`, `contact.html` (rewrite), `footer.html` (rewrite).
 
 **Modify:**
+
 - `templates/index.html` — replace the section include list with the new sections; update Google Fonts link to the real font(s); import `src/tokens.css` before `src/style.css`.
 - `src/style.css` — replace placeholder styles with the cloned design system + section styles.
 - `src/main.js` — mobile menu, FAQ accordion, smooth scroll, language switch, mock form submit.
@@ -52,29 +54,31 @@ Each section task follows the same loop. This is NOT a placeholder — it is the
 - `package.json` — add `"test": "node --test"` script.
 
 **Delete:**
+
 - `templates/sections/features.html`, `about.html` — replaced by the new section set (their content does not exist in the Figma design).
 
 **Section → node map (base = `601:259`):**
 
-| Section id | Partial | Figma node | Notes |
-|---|---|---|---|
-| navbar | `navbar.html` | `601:350` | logo + 4 links + "ĐĂNG KÝ HỌC" button |
-| hero | `hero.html` | `601:262` | full-bleed 1920×1080 hero image + title |
-| who-is-this-for | `who-is-this-for.html` | `601:376` | left intro + 4 audience cards |
-| syllabus | `syllabus.html` | `601:407` | 13 module cards in a 3-col grid |
-| feedback | `feedback.html` | `601:584` | "Feedback 1:1 / 100%" purple block |
-| certificate | `certificate.html` | `601:627` | certificate mockup |
-| student-work | `student-work.html` | `601:665` | student wireframe gallery (2 rows) |
-| enrollment | `enrollment.html` | `611:966` | "Đăng Ký Khóa Học Hôm Nay" CTA (node named "testimonials") |
-| faq | `faq.html` | `601:698` | accordion Q&A |
-| contact | `contact.html` | `601:758` | contact info + message form |
-| site-footer | `footer.html` | `601:781` | 4 nav columns + big GAMEGABYTE wordmark + legal row |
+| Section id      | Partial                | Figma node | Notes                                                      |
+| --------------- | ---------------------- | ---------- | ---------------------------------------------------------- |
+| navbar          | `navbar.html`          | `601:350`  | logo + 4 links + "ĐĂNG KÝ HỌC" button                      |
+| hero            | `hero.html`            | `601:262`  | full-bleed 1920×1080 hero image + title                    |
+| who-is-this-for | `who-is-this-for.html` | `601:376`  | left intro + 4 audience cards                              |
+| syllabus        | `syllabus.html`        | `601:407`  | 13 module cards in a 3-col grid                            |
+| feedback        | `feedback.html`        | `601:584`  | "Feedback 1:1 / 100%" purple block                         |
+| certificate     | `certificate.html`     | `601:627`  | certificate mockup                                         |
+| student-work    | `student-work.html`    | `601:665`  | student wireframe gallery (2 rows)                         |
+| enrollment      | `enrollment.html`      | `611:966`  | "Đăng Ký Khóa Học Hôm Nay" CTA (node named "testimonials") |
+| faq             | `faq.html`             | `601:698`  | accordion Q&A                                              |
+| contact         | `contact.html`         | `601:758`  | contact info + message form                                |
+| site-footer     | `footer.html`          | `601:781`  | 4 nav columns + big GAMEGABYTE wordmark + legal row        |
 
 ---
 
 ### Task 1: Foundation — restructure includes, section skeletons, build test harness
 
 **Files:**
+
 - Modify: `templates/index.html`
 - Create: `templates/sections/navbar.html`, `who-is-this-for.html`, `syllabus.html`, `feedback.html`, `certificate.html`, `student-work.html`, `enrollment.html`, `faq.html` (empty skeletons)
 - Modify: `templates/sections/hero.html`, `contact.html`, `footer.html`, `header.html`
@@ -83,6 +87,7 @@ Each section task follows the same loop. This is NOT a placeholder — it is the
 - Modify: `package.json` (add `test` script)
 
 **Interfaces:**
+
 - Produces: `templates/index.html` includes, in order: `navbar`, then inside `<main>`: `hero`, `who-is-this-for`, `syllabus`, `feedback`, `certificate`, `student-work`, `enrollment`, `faq`, `contact`; then `footer`.
 - Produces: `test/build.test.mjs` exporting no API — it shells `node compile.js` and asserts on the generated `index.html` + `en/index.html`.
 
@@ -91,39 +96,53 @@ Each section task follows the same loop. This is NOT a placeholder — it is the
 Create `test/build.test.mjs`:
 
 ```javascript
-import { test } from 'node:test';
-import assert from 'node:assert/strict';
-import { execSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { execSync } from "node:child_process";
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
 
-const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 // Section ids that must appear in BOTH compiled locale files.
 const SECTION_IDS = [
-  'hero', 'who-is-this-for', 'syllabus', 'feedback', 'certificate',
-  'student-work', 'enrollment', 'faq', 'contact', 'site-footer',
+  "hero",
+  "who-is-this-for",
+  "syllabus",
+  "feedback",
+  "certificate",
+  "student-work",
+  "enrollment",
+  "faq",
+  "contact",
+  "site-footer",
 ];
 
 function compileAndRead() {
-  execSync('node compile.js', { cwd: root, stdio: 'pipe' });
+  execSync("node compile.js", { cwd: root, stdio: "pipe" });
   return {
-    vi: readFileSync(join(root, 'index.html'), 'utf-8'),
-    en: readFileSync(join(root, 'en/index.html'), 'utf-8'),
+    vi: readFileSync(join(root, "index.html"), "utf-8"),
+    en: readFileSync(join(root, "en/index.html"), "utf-8"),
   };
 }
 
-test('both locales compile to HTML files', () => {
+test("both locales compile to HTML files", () => {
   const { vi, en } = compileAndRead();
-  assert.ok(vi.includes('<!DOCTYPE html>'), 'vi index missing doctype');
-  assert.ok(en.includes('<!DOCTYPE html>'), 'en index missing doctype');
+  assert.ok(vi.includes("<!DOCTYPE html>"), "vi index missing doctype");
+  assert.ok(en.includes("<!DOCTYPE html>"), "en index missing doctype");
 });
 
 test('no locale key leaks as literal "undefined"', () => {
   const { vi, en } = compileAndRead();
-  assert.ok(!vi.includes('>undefined<') && !vi.includes('"undefined"'), 'vi has undefined leak');
-  assert.ok(!en.includes('>undefined<') && !en.includes('"undefined"'), 'en has undefined leak');
+  assert.ok(
+    !vi.includes(">undefined<") && !vi.includes('"undefined"'),
+    "vi has undefined leak",
+  );
+  assert.ok(
+    !en.includes(">undefined<") && !en.includes('"undefined"'),
+    "en has undefined leak",
+  );
 });
 
 for (const id of SECTION_IDS) {
@@ -134,11 +153,11 @@ for (const id of SECTION_IDS) {
   });
 }
 
-test('hreflang alternates present in both locales', () => {
+test("hreflang alternates present in both locales", () => {
   const { vi, en } = compileAndRead();
   for (const html of [vi, en]) {
-    assert.ok(html.includes('hreflang="vi"'), 'missing hreflang vi');
-    assert.ok(html.includes('hreflang="en"'), 'missing hreflang en');
+    assert.ok(html.includes('hreflang="vi"'), "missing hreflang vi");
+    assert.ok(html.includes('hreflang="en"'), "missing hreflang en");
   }
 });
 ```
@@ -171,21 +190,19 @@ Give each the matching `id` from the SECTION_IDS list (`navbar` has no id requir
 Replace the `<%- include('sections/header.html') %>` + `<main>` block with:
 
 ```html
-  <%- include('sections/navbar.html') %>
+<%- include('sections/navbar.html') %>
 
-  <main>
-    <%- include('sections/hero.html') %>
-    <%- include('sections/who-is-this-for.html') %>
-    <%- include('sections/syllabus.html') %>
-    <%- include('sections/feedback.html') %>
-    <%- include('sections/certificate.html') %>
-    <%- include('sections/student-work.html') %>
-    <%- include('sections/enrollment.html') %>
-    <%- include('sections/faq.html') %>
-    <%- include('sections/contact.html') %>
-  </main>
+<main>
+  <%- include('sections/hero.html') %> <%-
+  include('sections/who-is-this-for.html') %> <%-
+  include('sections/syllabus.html') %> <%- include('sections/feedback.html') %>
+  <%- include('sections/certificate.html') %> <%-
+  include('sections/student-work.html') %> <%-
+  include('sections/enrollment.html') %> <%- include('sections/faq.html') %> <%-
+  include('sections/contact.html') %>
+</main>
 
-  <%- include('sections/footer.html') %>
+<%- include('sections/footer.html') %>
 ```
 
 - [ ] **Step 5: Delete obsolete partials and stale includes**
@@ -213,12 +230,14 @@ git commit -m "chore: restructure sections and add build test harness"
 ### Task 2: Design system — tokens, fonts, base styles
 
 **Files:**
+
 - Create: `src/tokens.css`
 - Modify: `templates/index.html` (import tokens, fix Google Fonts link)
 - Modify: `src/style.css` (reset + base typography using tokens)
 - Create: `src/assets/` (logo + any global bg from Figma)
 
 **Interfaces:**
+
 - Produces: CSS custom properties consumed by all later tasks. Required token names (fill values from Figma):
   `--color-bg`, `--color-bg-alt`, `--color-surface`, `--color-text`, `--color-text-muted`, `--color-accent` (the lime/green), `--color-accent-2` (the purple), `--color-border`;
   `--font-display`, `--font-body`;
@@ -234,12 +253,12 @@ Call `get_design_context` on the hero (`nodeId=601:262`) and one syllabus card (
 Add to `test/build.test.mjs`:
 
 ```javascript
-test('tokens.css is imported before style.css', () => {
+test("tokens.css is imported before style.css", () => {
   const { vi } = compileAndRead();
-  const tokenIdx = vi.indexOf('tokens.css');
-  const styleIdx = vi.indexOf('style.css');
-  assert.ok(tokenIdx !== -1, 'tokens.css not linked');
-  assert.ok(tokenIdx < styleIdx, 'tokens.css must be linked before style.css');
+  const tokenIdx = vi.indexOf("tokens.css");
+  const styleIdx = vi.indexOf("style.css");
+  assert.ok(tokenIdx !== -1, "tokens.css not linked");
+  assert.ok(tokenIdx < styleIdx, "tokens.css must be linked before style.css");
 });
 ```
 
@@ -255,18 +274,18 @@ Write `:root { ... }` with the token names from Interfaces, values transcribed f
 ```css
 :root {
   /* colors — from get_design_context on 601:262 / 601:584 */
-  --color-bg: #0a0a0a;            /* replace with exact hex from Figma */
-  --color-bg-alt: #f4f1ea;        /* off-white section bg */
+  --color-bg: #0a0a0a; /* replace with exact hex from Figma */
+  --color-bg-alt: #f4f1ea; /* off-white section bg */
   --color-surface: #ffffff;
   --color-text: #111111;
   --color-text-muted: #6b6b6b;
-  --color-accent: #c8ff00;        /* lime */
-  --color-accent-2: #6d28d9;      /* purple */
+  --color-accent: #c8ff00; /* lime */
+  --color-accent-2: #6d28d9; /* purple */
   --color-border: #e2e0d8;
 
   /* typography */
-  --font-display: 'Instrument Serif', Georgia, serif;   /* confirm from Figma */
-  --font-body: 'Inter', system-ui, sans-serif;          /* confirm from Figma */
+  --font-display: "Instrument Serif", Georgia, serif; /* confirm from Figma */
+  --font-body: "Inter", system-ui, sans-serif; /* confirm from Figma */
   --fs-hero: clamp(2.5rem, 6vw, 5rem);
   --fs-h2: clamp(2rem, 4vw, 3.5rem);
   --fs-h3: 1.5rem;
@@ -288,7 +307,7 @@ Write `:root { ... }` with the token names from Interfaces, values transcribed f
 Add before the `style.css` link:
 
 ```html
-  <link rel="stylesheet" href="/src/tokens.css">
+<link rel="stylesheet" href="/src/tokens.css" />
 ```
 
 Replace the Google Fonts `<link href="...Inter...Outfit...">` with the real fonts identified in Step 1 (e.g. the serif display + the body sans). Keep `preconnect` lines.
@@ -298,8 +317,16 @@ Replace the Google Fonts `<link href="...Inter...Outfit...">` with the real font
 Replace the file's top with a reset and base rules that use tokens:
 
 ```css
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
 body {
   font-family: var(--font-body);
   font-size: var(--fs-body);
@@ -308,11 +335,29 @@ body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
-h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.05; }
-a { color: inherit; text-decoration: none; }
-img { max-width: 100%; display: block; }
-.container { max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
-.section { padding-block: var(--space-section); }
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.05;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+.container {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.section {
+  padding-block: var(--space-section);
+}
 ```
 
 - [ ] **Step 7: Run the test to verify it passes**
@@ -366,6 +411,7 @@ git commit -m "feat: add design tokens, fonts, and base styles from Figma"
 **Files:** Modify `who-is-this-for.html`, `src/style.css`, `locales/*.json`.
 
 **Content (VI, verbatim):**
+
 - Kicker: `#AI PHÙ HỢP` · Heading: `Khoá Học Này Dành Cho Bạn.` · Sub: `Bạn không cần biết vẽ tay. Chỉ cần Figma và đam mê với game UI.` · Tool badge: `FIGMA`.
 - Cards (number / title / body):
   - `01` — `Nhà Thiết Kế Đồ Họa` — `Bạn đang làm trong ngành sáng tạo và muốn mở rộng kỹ năng sang thiết kế giao diện game chuyên nghiệp.`
@@ -389,6 +435,7 @@ git commit -m "feat: add design tokens, fonts, and base styles from Figma"
 **Files:** Modify `syllabus.html`, `src/style.css`, `locales/*.json`.
 
 **Content (VI, verbatim):**
+
 - Kicker `#CHƯƠNG TRÌNH` · Heading `Chương Trình học (Syllabus).`
 - Sub line 1: `20% UX - 80% UI. Sau khóa học, học viên sẽ có một portfolio mạnh mẽ để ứng tuyển vào các công ty game`
 - Sub line 2: `Từ cơ bản game UI đến hệ thống HUD nâng cao, 13 module trang bị toàn bộ kiến thức nền tảng thiết kế giao diện game.`
@@ -396,19 +443,84 @@ git commit -m "feat: add design tokens, fonts, and base styles from Figma"
 
 ```json
 [
-  {"n":"01","title":"Introduction to Game UI/UX, Styles & Moodboard","body":"Khám phá ngôn ngữ hình ảnh của giao diện game và xây dựng moodboard đầu tiên của bạn.","tags":["Nền Tảng","Thiết Kế Hình Ảnh","Moodboard"]},
-  {"n":"02","title":"Setup Frames, Wireframing a Game MVP (1)","body":"Thiết lập môi trường Figma và wireframe màn hình game đầu tiên của bạn.","tags":["Figma","Wireframe","MVP"]},
-  {"n":"03","title":"Wireframing a Game MVP (2)","body":"Tiếp tục xây dựng game MVP với kỹ thuật wireframe nâng cao và flow.","tags":["Bố Cục","Luồng","Di Động"]},
-  {"n":"04","title":"Hệ Thống Thiết Kế Game: Bố Cục PC & Typography","body":"Xây dựng hệ thống chữ có thể mở rộng và lưới bố cục cho giao diện game PC.","tags":["Typography","Lưới","PC"]},
-  {"n":"05","title":"Hệ Thống Thiết Kế Game: Màu Sắc, Gradient & Background","body":"Phát triển bảng màu nhất quán với gradient và nền không khí.","tags":["Màu Sắc","Gradient","Không Khí"]},
-  {"n":"06","title":"Hệ Thống Thiết Kế Game: Icons & Buttons","body":"Thiết kế thư viện icon nhất quán và trạng thái nút tương tác cho game.","tags":["Biểu Tượng","Thành Phần","Nút Bấm"]},
-  {"n":"07","title":"Main Menu & Player HUD","body":"Xây dựng thanh trạng thái, minimap, thanh kỹ năng và hệ thống crosshair dùng trong các game AAA.","tags":["HUD","Điều Hướng","Thanh Trạng Thái"]},
-  {"n":"08","title":"Overlay: Inventory, Pause & Loading Screens","body":"Thiết kế bộ màn hình phủ hoàn chỉnh với hiệu ứng chuyển tiếp mượt mà.","tags":["Màn Hình Phủ","UX","Phản Hồi"]},
-  {"n":"09","title":"Modals & Popups","body":"Tạo hộp xác nhận, tooltip và hệ thống popup cảm giác tự nhiên trong game.","tags":["Hộp Thoại","Tương Tác","Hoàn Thiện"]},
-  {"n":"10","title":"Trang Bị & Cài Đặt","body":"Thiết kế giao diện chọn trang bị và bảng cài đặt dễ tiếp cận.","tags":["Cài Đặt","UX","Khả Năng Tiếp Cận"]},
-  {"n":"11","title":"Prototype & Trình Bày Portfolio","body":"Đưa game UI vào cuộc sống với Figma prototyping và trình bày tác phẩm của bạn.","tags":["Prototype","Portfolio","Figma"]},
-  {"n":"12","title":"Trình Bày Portfolio (2)","body":"Tinh chỉnh, lặp lại và trình bày một tác phẩm portfolio sẵn sàng sản xuất.","tags":["Portfolio","Trình Bày","Đánh Giá"]},
-  {"n":"+13","title":"Mẹo / Thủ Thuật / Chuẩn Bị Phỏng Vấn (Bonus)","body":"Bí mật ngành, mẹo freelance và cách tìm được công việc game UI đầu tiên.","tags":["Bonus","Sự Nghiệp","Phỏng Vấn"]}
+  {
+    "n": "01",
+    "title": "Introduction to Game UI/UX, Styles & Moodboard",
+    "body": "Khám phá ngôn ngữ hình ảnh của giao diện game và xây dựng moodboard đầu tiên của bạn.",
+    "tags": ["Nền Tảng", "Thiết Kế Hình Ảnh", "Moodboard"]
+  },
+  {
+    "n": "02",
+    "title": "Setup Frames, Wireframing a Game MVP (1)",
+    "body": "Thiết lập môi trường Figma và wireframe màn hình game đầu tiên của bạn.",
+    "tags": ["Figma", "Wireframe", "MVP"]
+  },
+  {
+    "n": "03",
+    "title": "Wireframing a Game MVP (2)",
+    "body": "Tiếp tục xây dựng game MVP với kỹ thuật wireframe nâng cao và flow.",
+    "tags": ["Bố Cục", "Luồng", "Di Động"]
+  },
+  {
+    "n": "04",
+    "title": "Hệ Thống Thiết Kế Game: Bố Cục PC & Typography",
+    "body": "Xây dựng hệ thống chữ có thể mở rộng và lưới bố cục cho giao diện game PC.",
+    "tags": ["Typography", "Lưới", "PC"]
+  },
+  {
+    "n": "05",
+    "title": "Hệ Thống Thiết Kế Game: Màu Sắc, Gradient & Background",
+    "body": "Phát triển bảng màu nhất quán với gradient và nền không khí.",
+    "tags": ["Màu Sắc", "Gradient", "Không Khí"]
+  },
+  {
+    "n": "06",
+    "title": "Hệ Thống Thiết Kế Game: Icons & Buttons",
+    "body": "Thiết kế thư viện icon nhất quán và trạng thái nút tương tác cho game.",
+    "tags": ["Biểu Tượng", "Thành Phần", "Nút Bấm"]
+  },
+  {
+    "n": "07",
+    "title": "Main Menu & Player HUD",
+    "body": "Xây dựng thanh trạng thái, minimap, thanh kỹ năng và hệ thống crosshair dùng trong các game AAA.",
+    "tags": ["HUD", "Điều Hướng", "Thanh Trạng Thái"]
+  },
+  {
+    "n": "08",
+    "title": "Overlay: Inventory, Pause & Loading Screens",
+    "body": "Thiết kế bộ màn hình phủ hoàn chỉnh với hiệu ứng chuyển tiếp mượt mà.",
+    "tags": ["Màn Hình Phủ", "UX", "Phản Hồi"]
+  },
+  {
+    "n": "09",
+    "title": "Modals & Popups",
+    "body": "Tạo hộp xác nhận, tooltip và hệ thống popup cảm giác tự nhiên trong game.",
+    "tags": ["Hộp Thoại", "Tương Tác", "Hoàn Thiện"]
+  },
+  {
+    "n": "10",
+    "title": "Trang Bị & Cài Đặt",
+    "body": "Thiết kế giao diện chọn trang bị và bảng cài đặt dễ tiếp cận.",
+    "tags": ["Cài Đặt", "UX", "Khả Năng Tiếp Cận"]
+  },
+  {
+    "n": "11",
+    "title": "Prototype & Trình Bày Portfolio",
+    "body": "Đưa game UI vào cuộc sống với Figma prototyping và trình bày tác phẩm của bạn.",
+    "tags": ["Prototype", "Portfolio", "Figma"]
+  },
+  {
+    "n": "12",
+    "title": "Trình Bày Portfolio (2)",
+    "body": "Tinh chỉnh, lặp lại và trình bày một tác phẩm portfolio sẵn sàng sản xuất.",
+    "tags": ["Portfolio", "Trình Bày", "Đánh Giá"]
+  },
+  {
+    "n": "+13",
+    "title": "Mẹo / Thủ Thuật / Chuẩn Bị Phỏng Vấn (Bonus)",
+    "body": "Bí mật ngành, mẹo freelance và cách tìm được công việc game UI đầu tiên.",
+    "tags": ["Bonus", "Sự Nghiệp", "Phỏng Vấn"]
+  }
 ]
 ```
 
@@ -459,6 +571,7 @@ git commit -m "feat: add design tokens, fonts, and base styles from Figma"
 **Files:** Modify `student-work.html`, `src/style.css`, `locales/*.json`; add wireframe thumbnails to `src/assets/`.
 
 **Content (VI, verbatim):**
+
 - Heading `Wireframe Do Học Viên Thực Hiện`
 - Caption 1: `1// Wireframe thực hiện bởi Thu Hà từ lớp K01` (gallery row group `601:669`, 11 tiles)
 - Caption 2: `2// Wireframe thực hiện bởi Ngọc Anh từ lớp K01` (gallery row group `601:683`, 12 tiles)
@@ -511,9 +624,10 @@ git commit -m "feat: add design tokens, fonts, and base styles from Figma"
 **Files:** Modify `contact.html`, `src/style.css`, `locales/*.json`.
 
 **Content (VI, verbatim):**
+
 - Kicker `#LIÊN HỆ` · Heading `Nếu còn câu hỏi →`
 - Email label `Email` → `thalia@gamegabyte.com`
-- Social label `Mạng Xã Hội` → `@gameuxplatform`
+- Social label `Mạng Xã Hội` → `@GAMEGABYTEplatform`
 - Form fields: `Họ Và Tên`, `Địa Chỉ Email`, `Tin Nhắn`; submit `GỬI TIN NHẮN`
 
 - [ ] **Step 1: Extract** — Workflow A on `601:758`.
@@ -531,13 +645,14 @@ git commit -m "feat: add design tokens, fonts, and base styles from Figma"
 **Files:** Modify `footer.html`, `src/style.css`, `locales/*.json`.
 
 **Content (VI, verbatim):**
+
 - Columns:
   - `Điều Hướng`: `Trang Chủ`, `Khóa Học`, `Về Chúng Tôi`, `Giá Cả`
   - `Khóa Học`: `Thiết Kế HUD`, `Hệ Thống UX`, `Chuyển Động`, `Micro`
   - `Tài Nguyên`: `Nghiên Cứu Tình Huống`, `Blog`, `Tài Liệu`, `Tài Nguyên Thiết Kế`
   - `Pháp Lý`: `Bảo Mật`, `Điều Khoản`, `Cookies`, `Giấy Phép`
 - Big wordmark: `GAMEGABYTE`
-- Legal: `© 2024 NỀN TẢNG THIẾT KẾ GAMEUX. BẢO LƯU MỌI QUYỀN.` · socials `INSTAGRAM`, `TWITTER`, `LINKEDIN`
+- Legal: `© 2024 NỀN TẢNG THIẾT KẾ GAMEGABYTE. BẢO LƯU MỌI QUYỀN.` · socials `INSTAGRAM`, `TWITTER`, `LINKEDIN`
 
 - [ ] **Step 1: Extract** — Workflow A on `601:781`.
 - [ ] **Step 2: Content** — `t.footer = { columns: [{title, links:[...]}×4], wordmark: "GAMEGABYTE", legal, socials:[...] }`.
@@ -554,6 +669,7 @@ git commit -m "feat: add design tokens, fonts, and base styles from Figma"
 **Files:** Modify `src/main.js`, `src/style.css` (for JS-driven states), `templates/sections/navbar.html` (if extra hooks needed).
 
 **Interfaces:**
+
 - Consumes: DOM ids `#mobile-toggle`, `#nav-menu`, `#lang-switcher` (with `data-target-lang`), `#contact-form`, `.navbar`, `details` elements in `#faq`.
 - Produces: no exports (runs on `DOMContentLoaded`).
 
@@ -562,9 +678,14 @@ git commit -m "feat: add design tokens, fonts, and base styles from Figma"
 Add to `test/build.test.mjs`:
 
 ```javascript
-test('main.js is bundled and defines expected behaviors', () => {
-  const src = readFileSync(join(root, 'src/main.js'), 'utf-8');
-  for (const hook of ['mobile-toggle', 'lang-switcher', 'contact-form', 'DOMContentLoaded']) {
+test("main.js is bundled and defines expected behaviors", () => {
+  const src = readFileSync(join(root, "src/main.js"), "utf-8");
+  for (const hook of [
+    "mobile-toggle",
+    "lang-switcher",
+    "contact-form",
+    "DOMContentLoaded",
+  ]) {
     assert.ok(src.includes(hook), `main.js missing ${hook}`);
   }
 });
@@ -601,10 +722,16 @@ Expected: PASS.
 Add to `test/build.test.mjs`:
 
 ```javascript
-test('responsive breakpoints exist in stylesheet', () => {
-  const css = readFileSync(join(root, 'src/style.css'), 'utf-8');
-  assert.ok(css.includes('@media (max-width: 1024px)'), 'missing tablet breakpoint');
-  assert.ok(css.includes('@media (max-width: 640px)'), 'missing mobile breakpoint');
+test("responsive breakpoints exist in stylesheet", () => {
+  const css = readFileSync(join(root, "src/style.css"), "utf-8");
+  assert.ok(
+    css.includes("@media (max-width: 1024px)"),
+    "missing tablet breakpoint",
+  );
+  assert.ok(
+    css.includes("@media (max-width: 640px)"),
+    "missing mobile breakpoint",
+  );
 });
 ```
 
@@ -629,12 +756,20 @@ test('responsive breakpoints exist in stylesheet', () => {
 Add to `test/build.test.mjs`:
 
 ```javascript
-test('vi and en locales have identical key shapes', () => {
-  const vi = JSON.parse(readFileSync(join(root, 'locales/vi.json'), 'utf-8'));
-  const en = JSON.parse(readFileSync(join(root, 'locales/en.json'), 'utf-8'));
-  const keys = (o, p = '') => Object.entries(o).flatMap(([k, v]) =>
-    v && typeof v === 'object' && !Array.isArray(v) ? keys(v, `${p}${k}.`) : [`${p}${k}`]);
-  assert.deepEqual(keys(vi.t).sort(), keys(en.t).sort(), 'locale key shapes differ');
+test("vi and en locales have identical key shapes", () => {
+  const vi = JSON.parse(readFileSync(join(root, "locales/vi.json"), "utf-8"));
+  const en = JSON.parse(readFileSync(join(root, "locales/en.json"), "utf-8"));
+  const keys = (o, p = "") =>
+    Object.entries(o).flatMap(([k, v]) =>
+      v && typeof v === "object" && !Array.isArray(v)
+        ? keys(v, `${p}${k}.`)
+        : [`${p}${k}`],
+    );
+  assert.deepEqual(
+    keys(vi.t).sort(),
+    keys(en.t).sort(),
+    "locale key shapes differ",
+  );
 });
 ```
 
@@ -648,10 +783,12 @@ test('vi and en locales have identical key shapes', () => {
 
 Run: `npm run build`
 Expected: `dist/index.html` and `dist/en/index.html` produced. Then verify:
+
 ```bash
 ls dist dist/en
 grep -c 'hreflang' dist/index.html dist/en/index.html   # expect >=3 each
 ```
+
 Open `dist/index.html` and `dist/en/index.html` directly via `file://` and confirm: styles/images inlined (no broken links offline), language switch navigates between them, all sections render, VI and EN both correct.
 
 - [ ] **Step 6: Final visual QA** — compare full-page `dist/index.html` against `figma-screenshots/landing-601-259.png` top to bottom; note and fix any remaining spacing/color drift.

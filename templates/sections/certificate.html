@@ -1,0 +1,24 @@
+<section class="certificate" id="certificate">
+  <div class="container certificate__content">
+    <div class="certificate__left">
+      <span class="certificate__kicker"><%= t.certificate.kicker %></span>
+      <h2 class="certificate__heading"><%= t.certificate.heading %></h2>
+      <p class="certificate__body"><%= t.certificate.body %></p>
+
+      <ul class="certificate__checklist">
+        <% t.certificate.checklist.forEach(function(item) { %>
+          <li class="certificate__check-item">
+            <span class="certificate__check-icon">✓</span>
+            <span><%= item %></span>
+          </li>
+        <% }); %>
+      </ul>
+
+      <a href="#enrollment" class="certificate__cta"><%= t.certificate.cta %></a>
+    </div>
+
+    <div class="certificate__right">
+      <img src="/src/assets/certificate.jpg" alt="<%= t.certificate.heading %>" width="756" height="425">
+    </div>
+  </div>
+</section>

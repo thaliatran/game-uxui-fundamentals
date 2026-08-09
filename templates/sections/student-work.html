@@ -1,0 +1,28 @@
+<section class="student-work" id="student-work">
+  <div class="container">
+    <div class="student-work__header">
+      <h2 class="student-work__heading"><%= t.studentWork.heading %></h2>
+      <p class="student-work__caption"><%= t.studentWork.group1Caption %></p>
+    </div>
+  </div>
+
+  <div class="student-work__gallery">
+    <% t.studentWork.group1.forEach(function(label, i) { %>
+      <img src="/src/assets/student/g1-<%= String(i + 1).padStart(2, '0') %>.jpg" alt="<%= label %>" width="480" height="270">
+    <% }); %>
+  </div>
+
+  <div class="container">
+    <p class="student-work__caption student-work__caption--spaced"><%= t.studentWork.group2Caption %></p>
+  </div>
+
+  <div class="student-work__gallery">
+    <% t.studentWork.group2.forEach(function(label, i) { %>
+      <img src="/src/assets/student/g2-<%= String(i + 1).padStart(2, '0') %>.jpg" alt="<%= label %>" width="480" height="270">
+    <% }); %>
+  </div>
+
+  <div class="container">
+    <p class="student-work__closing"><%= t.studentWork.closing %></p>
+  </div>
+</section>

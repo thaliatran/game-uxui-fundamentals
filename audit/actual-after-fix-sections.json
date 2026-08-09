@@ -1,0 +1,79 @@
+{
+  "bodyHeight": 8380,
+  "docHeight": 8380,
+  "brokenImages": [],
+  "sections": [
+    {
+      "tag": "HEADER",
+      "id": "navbar",
+      "top": 0,
+      "h": 66
+    },
+    {
+      "tag": "MAIN",
+      "id": "",
+      "top": 0,
+      "h": 7836
+    },
+    {
+      "tag": "SECTION",
+      "id": "hero",
+      "top": 0,
+      "h": 810
+    },
+    {
+      "tag": "SECTION",
+      "id": "who-is-this-for",
+      "top": 810,
+      "h": 739
+    },
+    {
+      "tag": "SECTION",
+      "id": "syllabus",
+      "top": 1549,
+      "h": 1624
+    },
+    {
+      "tag": "SECTION",
+      "id": "feedback",
+      "top": 3173,
+      "h": 735
+    },
+    {
+      "tag": "SECTION",
+      "id": "certificate",
+      "top": 3909,
+      "h": 587
+    },
+    {
+      "tag": "SECTION",
+      "id": "student-work",
+      "top": 4496,
+      "h": 1576
+    },
+    {
+      "tag": "SECTION",
+      "id": "enrollment",
+      "top": 6071,
+      "h": 474
+    },
+    {
+      "tag": "SECTION",
+      "id": "faq",
+      "top": 6546,
+      "h": 801
+    },
+    {
+      "tag": "SECTION",
+      "id": "contact",
+      "top": 7347,
+      "h": 489
+    },
+    {
+      "tag": "FOOTER",
+      "id": "site-footer",
+      "top": 7836,
+      "h": 544
+    }
+  ]
+}
